@@ -1,0 +1,55 @@
+.fileSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+  .sectionTitle {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 28px;
+    color: #323232;
+  }
+  .fileSection-files {
+    width: 100%;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .fileSection {
+    gap: 20px;
+    .fileSection-files {
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .fileSection {
+    .fileSection-files {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .fileSection {
+    gap: 16px;
+    .sectionTitle {
+      font-size: 14px;
+      line-height: 24px;
+    }
+    .fileSection-files {
+      .files {
+        display: none;
+      }
+    }
+  }
+}

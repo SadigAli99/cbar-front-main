@@ -1,0 +1,191 @@
+.investmentCoinList-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .investmentCoinList-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .investmentCoinList-main {
+    margin-top: 24px;
+    width: 100%;
+    .investmentCoins-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .investmentCoinList {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+      .coin {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        border: 1px solid #e7edf0;
+        padding: 20px;
+        border-radius: 4px;
+        .coinImg {
+          width: 100%;
+          border-radius: 4px;
+          padding: 20px;
+          height: 154px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: rgba(245, 245, 245, 0.6);
+          box-shadow: 0px 2px 20px 0px rgba(138, 153, 161, 0.08) inset;
+
+          img {
+            max-width: 180px;
+            width: 100%;
+            max-height: 114px;
+            object-fit: contain;
+          }
+        }
+        .coinTitle {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #555555;
+        }
+        .more {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          border-radius: 4px;
+          gap: 8px;
+          background: #0a476a;
+          color: #fff;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          padding: 12px;
+          img {
+            width: 16px;
+            min-width: 16px;
+            height: 16px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .investmentCoinList-container {
+    margin: 116px auto 0;
+
+    .investmentCoinList-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .investmentCoinList-main {
+      margin-top: 20px;
+      .investmentCoinList {
+        gap: 20px;
+        .commemorativeCoin {
+          .coinImg {
+            padding: 20px;
+            img {
+              max-height: 90px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .investmentCoinList-container {
+    .investmentCoinList-main {
+      .investmentCoinList {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .investmentCoinList-container {
+    margin: 100px auto 0;
+
+    .investmentCoinList-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .investmentCoinList-main {
+      margin-top: 16px;
+
+      .investmentCoinList-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .investmentCoinList {
+        grid-template-columns: repeat(2, 1fr);
+        margin-top: 16px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .investmentCoinList-container {
+    .investmentCoinList-main {
+      .investmentCoinList {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+.bankNoteVideoContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+  .videoWrapper {
+    max-width: 700px;
+    width: 100%;
+    border-radius: 4px;
+    height: 390px;
+    iframe {
+      border: none;
+      border-radius: 4px;
+      height: 100%;
+      width: 100%;
+    }
+  }
+  .imgBox {
+    max-width: 500px;
+    width: 100%;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .bankNoteVideoContainer {
+    gap: 24px;
+    .videoWrapper {
+      max-width: 700px;
+      height: 260px;
+    }
+    .imgBox {
+      max-width: 400px;
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .bankNoteVideoContainer {
+    gap: 24px;
+    flex-direction: column-reverse;
+    .videoWrapper {
+      max-width: 100%;
+      height: 390px;
+    }
+    .imgBox {
+      max-width: 100%;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .bankNoteVideoContainer {
+    .videoWrapper {
+      height: 350px;
+    }
+  }
+}

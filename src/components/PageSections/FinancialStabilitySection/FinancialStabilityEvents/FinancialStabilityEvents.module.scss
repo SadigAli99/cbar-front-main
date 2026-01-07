@@ -1,0 +1,120 @@
+.financialEventsContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .financialEventsHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .financialEvents {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 24px;
+    .financialEvent {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #f5f5f5;
+      gap: 16px;
+      .eventTitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 28px;
+        color: #323232;
+      }
+      .eventDescription {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #323232;
+      }
+      .eventDate {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+      }
+      &:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .financialEventsContainer {
+    margin: 116px auto 0;
+
+    .financialEventsHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .financialEvents {
+      gap: 30px;
+      .financialEvent {
+        padding-bottom: 30px;
+        .eventTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .eventDate {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .financialEventsContainer {
+    margin: 100px auto 0;
+
+    .financialEventsHead {
+      flex-direction: column;
+      align-items: flex-start;
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .financialEvents {
+      gap: 40px;
+      .financialEvent {
+        padding-bottom: 40px;
+        .eventTitle {
+          font-size: 14px;
+          line-height: 20px;
+        }
+        .eventDescription {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}

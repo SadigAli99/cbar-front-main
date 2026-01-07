@@ -1,0 +1,168 @@
+.fileCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  .cardMain {
+    position: relative;
+    max-width: 288px;
+    width: 100%;
+    height: 388px;
+    border-radius: 4px;
+    border-top: 1px solid #f5f5f5;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    .content {
+      position: absolute;
+      padding: 134px 18px 44px;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      .cardTitle {
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        display: -webkit-box;
+        -webkit-line-clamp: 10;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+        border: none;
+        cursor: pointer;
+        background: transparent;
+      }
+    }
+  }
+  .cardBody {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    .cardTitle {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #1e1e1e;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      min-height: 48px;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      cursor: pointer;
+      text-align: left;
+    }
+    .cardTitle.active {
+      display: block;
+      overflow: initial;
+    }
+    .cardLinks {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .cardLink {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        p {
+          text-wrap: nowrap;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          color: #1e1e1e;
+        }
+        .icon {
+          width: 32px;
+          height: 32px;
+          min-width: 32px;
+          border: 1px solid #cf9d2b;
+          background: transparent;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 100px;
+          transition: 0.3s ease-in-out;
+          img {
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            transition: 0.3s ease-in-out;
+          }
+        }
+        &:hover {
+          .icon {
+            background: #cf9d2b;
+            img {
+              filter: brightness(100);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+.file-pdf {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #094160;
+      }
+    }
+  }
+}
+.file-excel {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #2f6764;
+      }
+    }
+  }
+}
+.file-xml {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #725618;
+      }
+    }
+  }
+}
+.file-zip {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #580b4d;
+      }
+    }
+  }
+}
+.file-rar {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #252068;
+      }
+    }
+  }
+}
+.file-word {
+  .cardMain {
+    .content {
+      .cardTitle,
+      .coverTitle {
+        color: #840000;
+      }
+    }
+  }
+}

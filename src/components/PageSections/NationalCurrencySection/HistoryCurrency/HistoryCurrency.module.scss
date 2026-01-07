@@ -1,0 +1,80 @@
+.historyCurrency-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .historyCurrency-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .historyCurrency-main {
+    width: 100%;
+    margin-top: 24px;
+    .periodTabs {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      .periodTab {
+        padding: 12px 16px;
+        border-radius: 4px;
+        border: 1px solid #e7edf0;
+        color: #939393;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        background: #fff;
+        width: max-content;
+        transition: 0.3s ease-in-out;
+      }
+      .periodTab.active {
+        background: #0a476a;
+        border-color: #0a476a;
+        color: #fff;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .historyCurrency-container {
+    margin: 116px auto 0;
+    .historyCurrency-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .historyCurrency-container {
+    margin: 100px auto 0;
+    .historyCurrency-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .historyCurrency-main {
+      margin-top: 16px;
+      .periodTabs {
+        .periodTab {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}

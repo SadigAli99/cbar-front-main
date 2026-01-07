@@ -1,0 +1,142 @@
+.volunteerModalContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .volunteerModal {
+    max-width: 1440px;
+    width: 100%;
+    .volunteerModal-inner {
+      width: 100%;
+      background: #fff;
+      max-height: calc(100svh - 40px);
+      overflow-x: auto;
+      padding: 30px 40px;
+      border-radius: 4px;
+      .closeModal {
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: auto;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      .modalDetail {
+        width: 100%;
+        margin-top: 16px;
+        display: flex;
+        align-items: flex-start;
+        gap: 24px;
+        .volunteerImage {
+          min-width: 500px;
+          width: 500px;
+          border-radius: 4px;
+          img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+          }
+        }
+        .volunteerInfo {
+          width: 100%;
+          .volunteerFullName {
+            font-weight: 600;
+            font-size: 28px;
+            line-height: 36px;
+            color: #0a476a;
+          }
+          .volunteerAbout {
+            margin-top: 16px;
+            width: 100%;
+            p {
+              font-weight: 400;
+              font-size: 16px;
+              line-height: 28px;
+              color: #6d6d6d;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .volunteerModalContainer {
+    .volunteerModal {
+      .volunteerModal-inner {
+        .modalDetail {
+          gap: 20px;
+          .volunteerImage {
+            min-width: 314px;
+            width: 314px;
+          }
+          .volunteerInfo {
+            .volunteerFullName {
+              font-size: 24px;
+              line-height: 36px;
+            }
+            .volunteerAbout {
+              p {
+                font-size: 14px;
+                line-height: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .volunteerModalContainer {
+    .volunteerModal {
+      .volunteerModal-inner {
+        .modalDetail {
+          .volunteerImage {
+            min-width: 244px;
+            width: 244px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .volunteerModalContainer {
+    .volunteerModal {
+      .volunteerModal-inner {
+        padding: 30px 20px;
+        .modalDetail {
+          gap: 16px;
+          flex-direction: column;
+          .volunteerImage {
+            min-width: 146px;
+            width: 146px;
+          }
+          .volunteerInfo {
+            .volunteerFullName {
+              font-size: 20px;
+              line-height: 32px;
+            }
+            .volunteerAbout {
+              p {
+                font-size: 12px;
+                line-height: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

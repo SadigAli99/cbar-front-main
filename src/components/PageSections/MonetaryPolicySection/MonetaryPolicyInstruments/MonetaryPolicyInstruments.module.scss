@@ -1,0 +1,87 @@
+.monetaryPolicyInstrumentsContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .monetaryPolicyInstrumentsHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .monetaryPolicyInstrumentsFiles {
+    margin-top: 24px;
+    width: 100%;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+
+    .mobileFilecardSlide {
+      margin-top: 16px;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .monetaryPolicyInstrumentsContainer {
+    margin: 116px auto 0;
+
+    .monetaryPolicyInstrumentsHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .monetaryPolicyInstrumentsFiles {
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .monetaryPolicyInstrumentsContainer {
+    .monetaryPolicyInstrumentsFiles {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .monetaryPolicyInstrumentsContainer {
+    margin: 100px auto 0;
+
+    .monetaryPolicyInstrumentsHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .monetaryPolicyInstrumentsFiles {
+      margin-top: 16px;
+      .files {
+        display: none;
+      }
+    }
+  }
+}

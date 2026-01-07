@@ -1,0 +1,19 @@
+.moneyMarket-chart {
+  width: 100%;
+  height: 505px;
+}
+@media only screen and (max-width: 1250px) {
+  .moneyMarket-chart {
+    height: 490px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .moneyMarket-chart {
+    height: 400px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .moneyMarket-chart {
+    height: 300px;
+  }
+}

@@ -1,0 +1,70 @@
+.monetaryPolicyDesicionsContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .monetaryPolicyDesicionsHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .monetaryPolicyDesicionsMain {
+    width: 100%;
+    margin-top: 24px;
+    .accordionList {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .monetaryPolicyDesicionsContainer {
+    margin: 116px auto 0;
+
+    .monetaryPolicyDesicionsHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .monetaryPolicyDesicionsMain {
+      .accordionList {
+        gap: 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .monetaryPolicyDesicionsContainer {
+    margin: 100px auto 0;
+
+    .monetaryPolicyDesicionsHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .monetaryPolicyDesicionsMain {
+      margin-top: 16px;
+    }
+  }
+}

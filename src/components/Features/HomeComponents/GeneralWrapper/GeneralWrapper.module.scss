@@ -1,0 +1,130 @@
+.marketActors-wrapper {
+  width: 100%;
+  margin-top: 24px;
+  .description {
+    width: 100%;
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+    overflow-x: auto;
+    p {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+    }
+  }
+  table {
+    width: 100%;
+    td,
+    th {
+      min-width: 100px;
+      padding: 14px;
+      border: 1px solid #e7edf0;
+    }
+  }
+  .marketActors-files {
+    width: 100%;
+    margin-bottom: 60px;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+  .accordion-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    .accDetailTxt {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+      overflow-x: auto;
+      table {
+        width: 100%;
+        td,
+        th {
+          min-width: 100px;
+          padding: 14px;
+          border: 1px solid #e7edf0;
+        }
+      }
+    }
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .marketActors-wrapper {
+    margin-top: 24px;
+    .marketActors-files {
+      margin-bottom: 36px;
+      .files {
+        gap: 30px 20px;
+      }
+    }
+    .accordion-list {
+      gap: 20px;
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .marketActors-wrapper {
+    margin-top: 24px;
+    .marketActors-files {
+      margin-bottom: 36px;
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    .accordion-list {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .marketActors-wrapper {
+    margin-top: 16px;
+    .description {
+      margin-bottom: 20px;
+      font-size: 14px;
+      line-height: 24px;
+      p {
+        font-size: 14px;
+        line-height: 24px;
+      }
+    }
+    .marketActors-files {
+      margin-bottom: 50px;
+      .files {
+        display: none;
+      }
+    }
+    .accordion-list {
+      .accDetailTxt {
+        font-size: 14px;
+        line-height: 24px;
+      }
+      .files {
+        display: none;
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+.coinMoneySlideContainer {
+  width: 312px;
+  min-width: 312px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  .coinMoneySlideHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 0 10px 16px;
+    border-bottom: 1px solid #d5d5d5;
+    .headTitle {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 28px;
+      color: #0a476a;
+    }
+    .swiper-buttons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .swiper-button-prev,
+      .swiper-button-next {
+        width: 24px;
+        height: 24px;
+        min-width: 24px;
+        cursor: pointer;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+  .coinMoneySlide {
+    width: 100%;
+    margin-top: 24px;
+    .slideItem {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .itemImage {
+        min-width: 136px;
+        width: 136px;
+        height: 136px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img {
+          max-width: 100%;
+          width: 100%;
+          height: 100%;
+          max-height: 136px;
+          object-fit: contain;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .coinMoneySlideContainer {
+    width: 100%;
+    min-width: 0;
+    .coinMoneySlideHead {
+      padding: 0 0 8px 0;
+    }
+  }
+}

@@ -1,0 +1,12 @@
+.number-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  .phoneNumber,
+  p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    color: #041722;
+  }
+}

@@ -1,0 +1,36 @@
+.hamburger {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-width: 32px;
+  position: relative;
+  img {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.3s ease-in-out;
+  }
+  .hamburgerIcon {
+    transform: scale(1);
+  }
+  .closeIcon {
+    transform: scale(0);
+  }
+}
+.hamburger.active {
+  .hamburgerIcon {
+    transform: scale(0);
+  }
+  .closeIcon {
+    transform: scale(1);
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .hamburger {
+    display: flex;
+  }
+}

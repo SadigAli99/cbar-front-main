@@ -1,0 +1,104 @@
+.clearingSettlementSystem-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .clearingSettlementSystem-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .clearingSettlementSystem-main {
+    margin-top: 24px;
+    width: 100%;
+    .clearingSettlementSystem-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .fileSections {
+      margin-top: 50px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 50px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .clearingSettlementSystem-container {
+    margin: 116px auto 0;
+    .clearingSettlementSystem-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .clearingSettlementSystem-main {
+      .fileSections {
+        margin-top: 30px;
+        gap: 30px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .clearingSettlementSystem-container {
+    margin: 100px auto 0;
+    .clearingSettlementSystem-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .clearingSettlementSystem-main {
+      margin-top: 16px;
+      .clearingSettlementSystem-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .fileSections {
+        gap: 24px;
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+.missionsContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .missionsHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .missionsMain {
+    width: 100%;
+    margin-top: 24px;
+    .missionsContent {
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+      }
+    }
+
+    .missionsBoxes {
+      margin-top: 36px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 50px;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .missionsContainer {
+    margin: 116px auto 0;
+
+    .missionsHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .missionsMain {
+      margin-top: 20px;
+      .missionsContent {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 18px;
+          line-height: 28px;
+        }
+      }
+
+      .missionsBoxes {
+        margin-top: 32px;
+        gap: 40px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .missionsContainer {
+    margin: 100px auto 0;
+
+    .missionsHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .missionsMain {
+      .missionsBoxes {
+        margin-top: 28px;
+        gap: 30px;
+      }
+    }
+  }
+}

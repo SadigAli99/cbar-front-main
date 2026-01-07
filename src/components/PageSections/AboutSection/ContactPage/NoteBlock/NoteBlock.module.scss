@@ -1,0 +1,34 @@
+.note {
+  margin-top: 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+
+  .noteTitle {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 24px;
+    color: #041722;
+  }
+
+  .noteDescription {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #38393c;
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .note {
+    margin-top: 40px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .note {
+    margin-top: 30px;
+  }
+}

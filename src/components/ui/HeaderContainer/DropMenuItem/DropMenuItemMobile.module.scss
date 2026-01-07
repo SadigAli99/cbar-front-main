@@ -1,0 +1,105 @@
+.dropdown-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  position: relative;
+  .mobile-mainlink {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    .main-link {
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 24px;
+      color: #1e1e1e;
+      width: 100%;
+    }
+    .nextMenuBtn {
+      width: 24px;
+      height: 24px;
+      min-width: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+  }
+  .subMenu {
+    display: flex;
+    position: fixed;
+    right: -100%;
+    opacity: 0;
+    visibility: hidden;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #fff;
+    width: 100%;
+    height: calc(100% - 175px);
+    top: 73.19px;
+    padding-top: 16px;
+    gap: 16px;
+    z-index: 3;
+    transition: 0.3s ease-in-out;
+    overflow-y: auto;
+    list-style: none;
+    .submenu-head {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+      .goBack {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        display: flex;
+        flex-direction: column;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      .subMenu-title {
+        color: #041722;
+        font-size: 20px;
+        font-weight: 600;
+        line-height: 32px;
+      }
+    }
+    .subMenu-main {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      .dropdown-menu {
+        .mobile-mainlink {
+          .main-link {
+            font-weight: 500;
+            color: #6d6d6d;
+          }
+          .nextMenuBtn {
+            width: 20px;
+            height: 20px;
+            min-width: 20px;
+          }
+        }
+      }
+    }
+    .submenu-head {
+      width: 100%;
+    }
+    .subMenu-main-li {
+      width: 100%;
+    }
+  }
+  .subMenu.active {
+    right: 0;
+    visibility: visible;
+    opacity: 1;
+  }
+}

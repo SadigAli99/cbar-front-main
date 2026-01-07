@@ -1,0 +1,211 @@
+.faqContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .faqHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .faqDesktopTabs {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+
+    .tabItem {
+      padding: 12px 16px;
+      border-radius: 4px;
+      border: 1px solid #e7edf0;
+      background: #fff;
+      color: #939393;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 24px;
+      transition: 0.3s ease-in-out;
+      &:hover {
+        border-color: #8eaaba;
+      }
+    }
+
+    .active {
+      background: #0a476a;
+      border-color: #0a476a;
+      color: #fff;
+    }
+  }
+
+  .faqDetails {
+    margin-top: 30px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .faqVideoArea {
+    margin-top: 70px;
+    width: 100%;
+
+    .faqVideoTitle {
+      color: #041722;
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 48px;
+    }
+
+    .faqVideo {
+      margin-top: 24px;
+      max-width: 600px;
+      width: 100%;
+      height: 336px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+    }
+
+    .goToPlayList {
+      display: block;
+      width: max-content;
+      margin-top: 20px;
+      padding: 16px;
+      border-radius: 4px;
+      color: #fff;
+      background: #0a476a;
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 24px;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        background: #094160;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .faqContainer {
+    margin: 116px auto 0;
+
+    .faqHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .faqDesktopTabs {
+      margin-top: 24px;
+    }
+
+    .faqDetails {
+      margin-top: 20px;
+      gap: 20px;
+    }
+
+    .faqVideoArea {
+      margin-top: 40px;
+
+      .faqVideoTitle {
+        font-size: 30px;
+        line-height: 40px;
+      }
+
+      .faqVideo {
+        margin-top: 24px;
+        max-width: 600px;
+        height: 336px;
+      }
+
+      .goToPlayList {
+        padding: 12px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .faqContainer {
+    .faqVideoArea {
+      .faqVideo {
+        max-width: 100%;
+        height: 490px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .faqContainer {
+    margin: 100px auto 0;
+
+    .faqHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .faqDesktopTabs {
+      display: none;
+    }
+
+    .faqDetails {
+      gap: 16px;
+    }
+
+    .faqVideoArea {
+      margin-top: 36px;
+
+      .faqVideoTitle {
+        font-size: 24px;
+        line-height: 36px;
+      }
+
+      .faqVideo {
+        height: 350px;
+      }
+
+      .goToPlayList {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .faqContainer {
+    .faqVideoArea {
+      .faqVideo {
+        height: 200px;
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+.withDrawnCoin-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .withDrawnCoin-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .withDrawnCoin-main {
+    width: 100%;
+    margin-top: 24px;
+    .headTabs {
+      width: 100%;
+      .slideItem {
+        width: 56px;
+        height: 56px;
+        min-width: 56px;
+        .headTab {
+          width: 100%;
+          height: 100%;
+          opacity: 0.4;
+          img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+          }
+        }
+        .headTab.active {
+          opacity: 1;
+        }
+      }
+    }
+    .categoryYears {
+      width: 100%;
+      margin-top: 40px;
+      .slideItem {
+        width: auto;
+        .year {
+          font-weight: 400;
+          font-size: 20px;
+          line-height: 32px;
+          text-align: center;
+          border-bottom: 2px solid transparent;
+          color: #787878;
+        }
+        .year.active {
+          font-weight: 600;
+          color: #0a476a;
+          border-color: #0a476a;
+        }
+      }
+    }
+    .nominalTitle {
+      margin: 40px 0 24px;
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 32px;
+      color: #041722;
+      width: 100%;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #f5f5f5;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .withDrawnCoin-container {
+    margin: 116px auto 0;
+    .withDrawnCoin-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .withDrawnCoin-main {
+      .categoryYears {
+        margin-top: 30px;
+        .slideItem {
+          .year {
+            font-size: 18px;
+            line-height: 28px;
+          }
+        }
+      }
+      .nominalTitle {
+        margin: 30px 0 16px;
+        font-size: 18px;
+        line-height: 28px;
+        padding-bottom: 6px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .withDrawnCoin-container {
+    margin: 100px auto 0;
+    .withDrawnCoin-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .withDrawnCoin-main {
+      margin-top: 16px;
+      .headTabs {
+        .slideItem {
+          width: 38px;
+          height: 38px;
+          min-width: 38px;
+        }
+      }
+      .categoryYears {
+        margin-top: 20px;
+        .slideItem {
+          .year {
+            font-size: 16px;
+            line-height: 24px;
+          }
+        }
+      }
+      .nominalTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+  }
+}

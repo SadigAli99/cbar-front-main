@@ -1,0 +1,128 @@
+.yieldCurveContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .yieldCurveHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .yieldCurveChart {
+    width: 100%;
+    margin-top: 24px;
+    padding: 30px 80px;
+    border-radius: 4px;
+    background: rgba(231, 237, 240, 0.5);
+  }
+  .yieldParamsCalendar {
+    margin-top: 100px;
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 60px;
+    .yieldCalendar {
+      max-width: 460px;
+      width: 100%;
+    }
+  }
+  .yieldCurveFiles {
+    width: 100%;
+    margin-top: 80px;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .yieldCurveContainer {
+    margin: 116px auto 0;
+
+    .yieldCurveHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .yieldCurveChart {
+      margin-top: 16px;
+      padding: 30px 50px;
+    }
+    .yieldParamsCalendar {
+      margin-top: 40px;
+      gap: 40px;
+      .yieldCalendar {
+        max-width: 460px;
+      }
+    }
+    .yieldCurveFiles {
+      width: 100%;
+      margin-top: 60px;
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992) {
+  .yieldCurveContainer {
+    .yieldCurveFiles {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .yieldCurveContainer {
+    margin: 100px auto 0;
+
+    .yieldCurveHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .yieldCurveChart {
+      margin-top: 16px;
+      padding: 24px 12px 24px 0;
+    }
+    .yieldParamsCalendar {
+      margin-top: 20px;
+      gap: 20px;
+      flex-direction: column;
+      .yieldCalendar {
+        max-width: 100%;
+      }
+    }
+    .yieldCurveFiles {
+      margin-top: 50px;
+      .files {
+        display: none;
+      }
+    }
+  }
+}

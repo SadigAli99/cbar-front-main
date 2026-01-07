@@ -1,0 +1,50 @@
+.homeStatistics-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 120px auto 0;
+  .tab-btns {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    width: 100%;
+    border-bottom: 1px solid #e8e8e8;
+    .tab-btn {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 32px;
+      color: #787878;
+      padding: 8px 12px 6px;
+      border-bottom: 2px solid transparent;
+    }
+    .active {
+      color: #0a476a;
+      border-color: #4cc1b6;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .homeStatistics-container {
+    margin: 100px auto 0;
+    .tab-btns {
+      gap: 20px;
+      .tab-btn {
+        font-size: 18px;
+        line-height: 28px;
+        padding: 8px 10px 6px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .homeStatistics-container {
+    margin: 80px auto 0;
+    .tab-btns {
+      gap: 12px;
+      .tab-btn {
+        font-size: 14px;
+        line-height: 20px;
+        padding: 8px 6px 6px;
+      }
+    }
+  }
+}

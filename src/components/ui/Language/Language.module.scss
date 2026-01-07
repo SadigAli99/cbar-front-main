@@ -1,0 +1,19 @@
+.language {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  .lang-item {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #0a476a;
+  }
+  .line {
+    width: 2px;
+    height: 15px;
+    background: #07324b;
+  }
+  .active {
+    font-weight: 600;
+  }
+}

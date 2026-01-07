@@ -1,0 +1,38 @@
+.printBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border: 2px solid #939393;
+  border-radius: 8px;
+  margin-left: auto;
+  p {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #939393;
+    text-wrap: nowrap;
+  }
+  img {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .printBtn {
+    margin-left: 0;
+    gap: 0;
+    padding: 0;
+    border: none;
+    border-radius: 4px;
+    background: #f5f5f5;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    justify-content: center;
+    p {
+      display: none;
+    }
+  }
+}

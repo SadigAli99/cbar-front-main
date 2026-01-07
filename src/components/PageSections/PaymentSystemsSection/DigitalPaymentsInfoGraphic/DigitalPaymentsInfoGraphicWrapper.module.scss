@@ -1,0 +1,162 @@
+.digitalPaymentsInfoGraphic-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .digitalPaymentsInfoGraphic-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+    .toggleMode {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      p {
+        font-weight: 500;
+        font-size: 18px;
+        line-height: 28px;
+        transition: 0.3s ease-in-out;
+      }
+      .txtModeMonthly {
+        color: #0a476a;
+      }
+      .changeMode {
+        width: 68px;
+        min-width: 68px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        background: #f9f9f9;
+        border: 1px solid #f4f4f4;
+        box-shadow: 0px 2px 4px 0px rgba(162, 173, 206, 0.08);
+        border-radius: 100px;
+        transition: 0.3s ease-in-out;
+        position: relative;
+        .circle {
+          width: 24px;
+          height: 24px;
+          min-width: 24px;
+          border-radius: 100px;
+          background: #e2e2e2;
+          transition: 0.3s ease-in-out;
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 4px;
+        }
+      }
+      .txtModeSemiAnnual {
+        color: #8eaaba;
+      }
+    }
+    .toggleMode.changed {
+      .txtModeMonthly {
+        color: #8eaaba;
+      }
+      .changeMode {
+        background: #0a476a;
+        border-color: #0a476a;
+        box-shadow: 0px 4px 4px 0px rgba(128, 134, 151, 0.08);
+        .circle {
+          background: #fff;
+          left: 40px;
+        }
+      }
+      .txtModeSemiAnnual {
+        color: #0a476a;
+      }
+    }
+  }
+  .accordion-list {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    .graphics-list {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .digitalPaymentsInfoGraphic-container {
+    margin: 116px auto 0;
+    .digitalPaymentsInfoGraphic-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+      .toggleMode {
+        gap: 8px;
+        p {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .changeMode {
+          width: 64px;
+          min-width: 64px;
+          height: 30px;
+          .circle {
+            width: 22px;
+            height: 22px;
+            min-width: 22px;
+          }
+        }
+      }
+      .toggleMode.changed {
+        .changeMode {
+          .circle {
+            left: 38px;
+          }
+        }
+      }
+    }
+    .accordion-list {
+      margin-top: 24px;
+      gap: 12px;
+      .graphics-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .digitalPaymentsInfoGraphic-container {
+    .accordion-list {
+      .graphics-list {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .digitalPaymentsInfoGraphic-container {
+    margin: 100px auto 0;
+    .digitalPaymentsInfoGraphic-head {
+      flex-direction: column;
+      align-items: flex-start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .accordion-list {
+      margin-top: 16px;
+      gap: 8px;
+    }
+  }
+}

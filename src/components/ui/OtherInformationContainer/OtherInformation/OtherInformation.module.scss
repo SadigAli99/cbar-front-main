@@ -1,0 +1,62 @@
+.otherInformation-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 120px auto 0;
+  position: relative;
+  h2 {
+    width: 100%;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 32px;
+    color: #041722;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d9dadc;
+  }
+  .otherInformation-slide {
+    width: 100%;
+    margin-top: 24px;
+    position: initial;
+    .slideItem {
+      width: 288px;
+      background: transparent;
+      height: auto;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .otherInformation-container {
+    margin: 100px auto 0;
+    h2 {
+      font-size: 18px;
+      line-height: 28px;
+      padding-bottom: 6px;
+    }
+    .otherInformation-slide {
+      margin-top: 20px;
+      .swiper-button-prev,
+      .swiper-button-next {
+        top: 13px;
+        --swiper-navigation-size: 15px;
+      }
+      .swiper-button-prev {
+        right: 102px;
+      }
+      .swiper-button-next {
+        right: 68px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .otherInformation-container {
+    margin: 80px auto 0;
+    .otherInformation-slide {
+      .swiper-button-prev {
+        right: 62px;
+      }
+      .swiper-button-next {
+        right: 28px;
+      }
+    }
+  }
+}

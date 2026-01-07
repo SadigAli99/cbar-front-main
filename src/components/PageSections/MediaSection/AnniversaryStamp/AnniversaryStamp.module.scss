@@ -1,0 +1,75 @@
+.anniversaryStamp-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .anniversaryStamp-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .anniversaryStamp-main {
+    margin-top: 24px;
+    width: 100%;
+    .stampTitle {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 28px;
+      color: #1e1e1e;
+    }
+    .stampImg {
+      margin-top: 30px;
+      max-width: 600px;
+      height: auto;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .anniversaryStamp-container {
+    margin: 116px auto 0;
+    .anniversaryStamp-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .anniversaryStamp-main {
+      .stampTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .stampImg {
+        margin-top: 24px;
+        max-width: 500px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .anniversaryStamp-container {
+    margin: 100px auto 0;
+    .anniversaryStamp-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .anniversaryStamp-main {
+      margin-top: 16px;
+      .stampImg {
+        margin-top: 20px;
+        max-width: 100%;
+      }
+    }
+  }
+}

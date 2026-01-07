@@ -1,0 +1,79 @@
+.yearlyCurrencyCirculation-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  .yearlyCurrencyCirculation {
+    width: 100%;
+    background: rgba(231, 237, 240, 0.4);
+    padding: 40px 80px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    .boxTitle {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 28px;
+      text-align: center;
+      color: #041e2d;
+    }
+    .boxSubTitle {
+      font-weight: 400;
+      font-size: 18px;
+      line-height: 28px;
+      text-align: center;
+      color: #041e2d;
+    }
+    :global(.recharts-default-legend) {
+      gap: 4px 8px !important;
+    }
+  }
+  .downloadFile {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    border: 2px solid #0a476a;
+    border-radius: 4px;
+    gap: 8px;
+    font-weight: 500;
+    font-size: 16px;
+    color: #0a476a;
+    line-height: 24px;
+    width: max-content;
+    padding: 10px;
+    img {
+      min-width: 16px;
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .yearlyCurrencyCirculation-container {
+    .yearlyCurrencyCirculation {
+      padding: 30px 60px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .yearlyCurrencyCirculation-container {
+    .yearlyCurrencyCirculation {
+      padding: 20px 10px;
+      gap: 16px;
+      .boxTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .boxSubTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+    .downloadFile {
+      margin-top: 16px;
+      padding: 8px;
+    }
+  }
+}

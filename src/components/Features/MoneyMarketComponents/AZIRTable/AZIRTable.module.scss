@@ -1,0 +1,201 @@
+.azirTableContainer {
+  margin-top: 70px;
+  width: 100%;
+  .dateFilter {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 24px;
+    .dateInput {
+      width: 100%;
+      position: relative;
+      max-width: 450px;
+      .calenderIcon {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        left: 12px;
+        width: 24px;
+        height: 24px;
+        z-index: 2;
+      }
+      :global(.ant-picker) {
+        width: 100%;
+        padding-left: 44px;
+        height: 56px;
+        border-color: #f0f0f0;
+        &:hover {
+          border-color: #f0f0f0;
+        }
+        :global(.ant-picker-outlined) {
+          &:focus-within {
+            box-shadow: none !important;
+          }
+        }
+        :global(.ant-picker-input) {
+          input {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 24px;
+            color: #939393;
+          }
+        }
+      }
+    }
+    .submitFilter {
+      min-width: 126px;
+      width: 126px;
+      border-radius: 4px;
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      background: #0a476a;
+    }
+    .downloadFile {
+      display: flex;
+      align-items: center;
+      border: 2px solid #0a476a;
+      border-radius: 4px;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 16px;
+      color: #0a476a;
+      line-height: 24px;
+      width: max-content;
+      padding: 14px 26px;
+      img {
+        min-width: 16px;
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+  .tableWrapper {
+    margin-top: 24px;
+    width: 100%;
+    overflow: auto;
+    border: 1px solid #f5f5f5;
+    border-radius: 4px;
+    max-height: 400px;
+    .table {
+      width: 100%;
+      border-collapse: collapse;
+      thead {
+        tr {
+          th {
+            min-width: 130px;
+            text-align: start;
+            font-size: 16px;
+            line-height: 24px;
+            font-weight: 600;
+            color: #323232;
+            padding: 12px 20px;
+            border-right: 1px solid #f5f5f5;
+            &:last-child {
+              border-right: none;
+            }
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          td {
+            min-width: 130px;
+            padding: 12px 20px;
+            font-size: 16px;
+            line-height: 24px;
+            font-weight: 400;
+            color: #323232;
+            border-top: 1px solid #f5f5f5;
+            border-right: 1px solid #f5f5f5;
+            vertical-align: middle;
+            text-wrap: nowrap;
+            &:last-child {
+              border-right: none;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .azirTableContainer {
+    margin-top: 40px;
+    .dateFilter {
+      gap: 16px;
+      .dateInput {
+        :global(.ant-picker) {
+          height: 48px;
+        }
+      }
+      .submitFilter {
+        min-width: 110px;
+        width: 110px;
+        padding: 12px;
+      }
+      .downloadFile {
+        font-size: 16px;
+        line-height: 24px;
+        padding: 10px 18px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .azirTableContainer {
+    margin-top: 24px;
+    .dateFilter {
+      gap: 12px;
+      flex-direction: column;
+      .dateInput {
+        max-width: 100%;
+      }
+      .submitFilter {
+        min-width: 0;
+        width: 100%;
+        padding: 14px;
+        font-size: 14px;
+        line-height: 20px;
+      }
+      .downloadFile {
+        font-size: 14px;
+        line-height: 20px;
+        padding: 12px 26px;
+        width: 100%;
+        justify-content: center;
+      }
+    }
+    .tableWrapper {
+      margin-top: 20px;
+      .table {
+        thead {
+          tr {
+            th {
+              font-size: 14px;
+              line-height: 20px;
+              padding: 12px;
+            }
+          }
+        }
+
+        tbody {
+          tr {
+            td {
+              padding: 12px;
+              font-size: 14px;
+              line-height: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

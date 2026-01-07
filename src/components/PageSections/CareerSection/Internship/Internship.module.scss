@@ -1,0 +1,144 @@
+.internshipContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .internshipHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .internshipMain {
+    width: 100%;
+    margin-top: 24px;
+    .internshipContent {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+
+    .internshipTabs {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 30px;
+
+      .tabBtn {
+        padding: 12px 16px;
+        border: 1px solid #e6eeef;
+        border-radius: 4px;
+        background: #fff;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #939393;
+        text-align: start;
+        display: flex;
+        align-items: flex-start;
+        transition: 0.3s ease-in-out;
+      }
+
+      .active {
+        background: #0a476a;
+        color: #fff;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .internshipContainer {
+    margin: 116px auto 0;
+
+    .internshipHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .internshipMain {
+      .internshipTabs {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+        margin-top: 24px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .internshipContainer {
+    margin: 100px auto 0;
+
+    .internshipHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .internshipMain {
+      margin-top: 16px;
+
+      .internshipContent {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .internshipTabs {
+        grid-template-columns: repeat(1, 1fr);
+        margin-top: 20px;
+
+        .tabBtn {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}

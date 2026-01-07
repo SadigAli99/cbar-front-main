@@ -1,0 +1,174 @@
+.payWinWrapper {
+  width: 100%;
+  margin-top: 24px;
+  .smalltitle {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #323232;
+  }
+  .payWinWrapper-img {
+    margin-top: 24px;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+  }
+  .payWinWrapperDescription {
+    width: 100%;
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+    img {
+      max-width: 100%;
+    }
+    ul {
+      padding-left: 18px;
+    }
+  }
+  .payWinWrapperVideo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 40px;
+    margin-bottom: 36px;
+    gap: 40px;
+    .videoItem {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+      .videoTitle {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 28px;
+        color: #2461dc;
+      }
+      iframe {
+        max-width: 560px;
+        width: 100%;
+        border: none;
+      }
+    }
+  }
+  .payWin-files {
+    width: 100%;
+    margin-top: 24px;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+  .payWin-faqs {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 50px;
+    gap: 16px;
+    .faqsTitle {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 32px;
+      color: #323232;
+    }
+    .faqs {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      gap: 12px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .payWinWrapper {
+    .payWinWrapperDescription {
+      margin-top: 20px;
+    }
+    .payWinWrapperVideo {
+      margin-top: 30px;
+      margin-bottom: 16px;
+      .videoItem {
+        gap: 20px;
+      }
+    }
+    .payWin-files {
+      margin-top: 20px;
+      .files {
+        gap: 30px 20px;
+      }
+    }
+    .payWin-faqs {
+      margin-top: 36px;
+      gap: 12px;
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .payWinWrapper {
+    .payWin-files {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .payWinWrapper {
+    margin-top: 16px;
+    .smalltitle {
+      font-size: 14px;
+      line-height: 24px;
+    }
+    .payWinWrapper-img {
+      margin-top: 16px;
+    }
+    .payWinWrapperDescription {
+      margin-top: 16px;
+      font-size: 14px;
+      line-height: 24px;
+    }
+    .payWinWrapperVideo {
+      margin-top: 24px;
+      margin-bottom: 306px;
+      .videoItem {
+        gap: 16px;
+        .videoTitle {
+          font-size: 14px;
+          line-height: 24px;
+        }
+        iframe {
+          max-width: 100%;
+        }
+      }
+    }
+    .payWin-files {
+      margin-top: 24px;
+      .files {
+        display: none;
+      }
+    }
+    .payWin-faqs {
+      margin-top: 24px;
+      gap: 24px;
+      .faqsTitle {
+        font-size: 18px;
+        line-height: 28px;
+      }
+      .faqs {
+        gap: 8px;
+      }
+    }
+  }
+}

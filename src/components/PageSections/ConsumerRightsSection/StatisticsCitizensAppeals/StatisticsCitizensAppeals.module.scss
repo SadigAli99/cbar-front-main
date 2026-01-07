@@ -1,0 +1,293 @@
+.citizensAppeals-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .citizensAppeals-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .appealsFilter {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    .filterItems {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+
+      /* Ant Design Select — global scope */
+      :global(.ant-select) {
+        width: 100%;
+        height: 56px;
+        outline: none;
+        border-radius: 4px;
+
+        :global(.ant-select-selector) {
+          border-color: #f0f0f0 !important;
+          box-shadow: none !important;
+          height: 56px; /* konteyner hündürlüyü ilə uyğun */
+          display: flex;
+          align-items: center;
+        }
+
+        :global(.ant-select-arrow) {
+          color: #07324b;
+        }
+
+        :global(.ant-select-selection-item) {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #07324b;
+        }
+      }
+      .dateInput {
+        width: 100%;
+        position: relative;
+        .calenderIcon {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 12px;
+          width: 24px;
+          height: 24px;
+          z-index: 2;
+        }
+        :global(.ant-picker) {
+          width: 100%;
+          padding-left: 44px;
+          height: 56px;
+          border-color: #f0f0f0;
+          &:hover {
+            border-color: #f0f0f0;
+          }
+          :global(.ant-picker-outlined) {
+            &:focus-within {
+              box-shadow: none !important;
+            }
+          }
+          :global(.ant-picker-input) {
+            input {
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 24px;
+              color: #939393;
+            }
+          }
+        }
+      }
+    }
+
+    .searchBtn {
+      width: 62px;
+      min-width: 62px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 4px;
+      background: #0a476a;
+
+      p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #fff;
+        text-align: center;
+        display: none;
+      }
+
+      img {
+        width: 16px;
+        height: 16px;
+      }
+    }
+  }
+  .citizensAppeals-main {
+    width: 100%;
+    margin-top: 20px;
+    .citizensAppealsTables {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: flex-start;
+      margin-bottom: 50px;
+      overflow-x: auto;
+    }
+    .infographics-container {
+      margin-top: 20px;
+      width: 100%;
+      .sectionTitle {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 36px;
+        color: #07324b;
+      }
+      .infographics {
+        margin-top: 24px;
+        width: 100%;
+        .files {
+          width: 100%;
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 40px 24px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .citizensAppeals-container {
+    margin: 116px auto 0;
+
+    .citizensAppeals-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .appealsFilter {
+      gap: 12px;
+
+      .filterItems {
+        gap: 12px;
+
+        /* Ant Design Select — global scope */
+        :global(.ant-select) {
+          height: 48px;
+
+          :global(.ant-select-selector) {
+            height: 48px;
+          }
+        }
+        .dateInput {
+          :global(.ant-picker) {
+            height: 48px;
+          }
+        }
+      }
+
+      .searchBtn {
+        height: 48px;
+      }
+    }
+    .citizensAppeals-main {
+      .citizensAppealsTables {
+        margin-bottom: 30px;
+      }
+
+      .infographics-container {
+        .sectionTitle {
+          font-size: 22px;
+          line-height: 32px;
+        }
+        .infographics {
+          .files {
+            gap: 30px 20px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .citizensAppeals-container {
+    .citizensAppeals-main {
+      .infographics-container {
+        .infographics {
+          .files {
+            grid-template-columns: repeat(2, 1fr);
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .citizensAppeals-container {
+    margin: 100px auto 0;
+
+    .citizensAppeals-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .appealsFilter {
+      gap: 12px;
+      margin-top: 16px;
+      flex-direction: column;
+      align-items: flex-start;
+
+      .filterItems {
+        grid-template-columns: repeat(1, 1fr);
+
+        :global(.ant-select) {
+          height: 48px;
+
+          :global(.ant-select-selector) {
+            height: 48px;
+          }
+        }
+        .dateInput {
+          :global(.ant-picker) {
+            height: 48px;
+          }
+        }
+      }
+
+      .searchBtn {
+        height: 48px;
+        min-width: 0;
+        width: 100%;
+
+        p {
+          display: block;
+        }
+
+        img {
+          display: none;
+        }
+      }
+    }
+    .citizensAppeals-main {
+      .citizensAppealsTables {
+        gap: 16px;
+        margin-bottom: 12px;
+      }
+      .infographics-container {
+        .infographics {
+          margin-top: 16px;
+          .files {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}

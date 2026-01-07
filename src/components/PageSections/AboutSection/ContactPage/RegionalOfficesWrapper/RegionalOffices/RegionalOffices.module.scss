@@ -1,0 +1,73 @@
+.regionalOffices_section {
+  margin-top: 80px;
+  width: 100%;
+
+  .regionalOffices_title {
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 36px;
+    color: #041722;
+  }
+
+  .regionalOffices {
+    margin-top: 48px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .regionalOffices_section {
+    margin-top: 60px;
+
+    .regionalOffices_title {
+      font-size: 24px;
+      line-height: 32px;
+    }
+
+    .regionalOffices {
+      margin-top: 40px;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .regionalOffices_section {
+    .regionalOffices {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .regionalOffices_section {
+    margin-top: 40px;
+
+    .regionalOffices_title {
+      font-size: 22px;
+      line-height: 30px;
+    }
+
+    .regionalOffices {
+      margin-top: 30px;
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .regionalOffices_section {
+    .regionalOffices {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      flex-wrap: nowrap;
+    }
+  }
+}

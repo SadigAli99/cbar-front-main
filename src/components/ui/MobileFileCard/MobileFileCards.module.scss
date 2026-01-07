@@ -1,0 +1,15 @@
+.mobile-filecard-slide {
+  width: 100%;
+  display: none;
+  .slideItem {
+    width: 288px;
+    .fileCard {
+      width: 100%;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .mobile-filecard-slide {
+    display: block;
+  }
+}

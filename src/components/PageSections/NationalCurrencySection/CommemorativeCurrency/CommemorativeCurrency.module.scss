@@ -1,0 +1,234 @@
+.commemorativeCurrency-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .commemorativeCurrency-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .commemorativeCurrency-main {
+    margin-top: 24px;
+    width: 100%;
+    .commemorativeCurrency-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .commemorativeCurrency-categories {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+      .categoryLink {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #ffffff;
+        border-radius: 4px;
+        border: 1px solid #e7edf0;
+        padding: 20px;
+        gap: 20px;
+        .categoryImg {
+          width: 100%;
+          min-width: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 4px;
+          height: 154px;
+          padding: 20px 30px;
+          background: rgba(245, 245, 245, 0.6);
+          box-shadow: 0px 2px 20px 0px rgba(138, 161, 157, 0.08) inset;
+          img {
+            max-width: 180px;
+            width: 100%;
+            max-height: 80px;
+            object-fit: contain;
+          }
+        }
+        .categoryName {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #555555;
+        }
+      }
+    }
+    .onlySalesSystem {
+      margin-top: 60px;
+      width: 100%;
+      .onlySalesSystemTitle {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+      .onlySalesSystemDescription {
+        margin-top: 16px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+      }
+      .onlySalesSystemLink {
+        margin-top: 16px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        border: 2px solid #0a476a;
+        color: #0a476a;
+        font-weight: 500;
+        font-style: Medium;
+        font-size: 16px;
+        line-height: 24px;
+        border-radius: 4px;
+        padding: 14px;
+        width: max-content;
+      }
+      .onSaleCommemorativeContainer {
+        margin-top: 40px;
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .commemorativeCurrency-container {
+    margin: 116px auto 0;
+    .commemorativeCurrency-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .commemorativeCurrency-main {
+      .commemorativeCurrency-categories {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        .categoryLink {
+          gap: 16px;
+          .categoryImg {
+            padding: 24px;
+            img {
+              max-height: 90px;
+            }
+          }
+        }
+      }
+      .onlySalesSystem {
+        margin-top: 40px;
+        .onlySalesSystemTitle {
+          font-size: 18px;
+          line-height: 28px;
+        }
+        .onSaleCommemorativeContainer {
+          margin-top: 30px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .commemorativeCurrency-container {
+    .commemorativeCurrency-main {
+      .commemorativeCurrency-categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .commemorativeCurrency-container {
+    margin: 100px auto 0;
+    .commemorativeCurrency-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .commemorativeCurrency-main {
+      margin-top: 16px;
+      .commemorativeCurrency-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .commemorativeCurrency-categories {
+        gap: 16px;
+        grid-template-columns: repeat(1, 1fr);
+        .categoryLink {
+          .categoryImg {
+            height: 184px;
+            img {
+              max-width: 240px;
+              max-height: 120px;
+            }
+          }
+          .categoryName {
+            font-size: 14px;
+            line-height: 20px;
+          }
+        }
+      }
+      .onlySalesSystem {
+        .onlySalesSystemTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .onlySalesSystemDescription {
+          margin-top: 12px;
+          font-size: 14px;
+        }
+        .onlySalesSystemLink {
+          padding: 12px;
+        }
+        .onSaleCommemorativeContainer {
+          margin-top: 24px;
+        }
+      }
+    }
+  }
+}

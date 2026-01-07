@@ -1,0 +1,250 @@
+.infoScheduleContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .infoScheduleHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .infoScheduleMain {
+    width: 100%;
+    margin-top: 24px;
+    .smallTitle {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 28px;
+      color: #38393c;
+    }
+    .filters {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 24px;
+      :global(.ant-select) {
+        max-width: 276px;
+        width: 100%;
+        height: 48px;
+        outline: none;
+        border-radius: 4px;
+
+        :global(.ant-select-selector) {
+          border-color: #f0f0f0 !important;
+          box-shadow: none !important;
+          height: 48px; /* konteyner hündürlüyü ilə uyğun */
+          display: flex;
+          align-items: center;
+        }
+
+        :global(.ant-select-arrow) {
+          color: #07324b;
+        }
+
+        :global(.ant-select-selection-item) {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #07324b;
+        }
+      }
+      .searchBtn {
+        width: 54px;
+        min-width: 54px;
+        height: 48px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 4px;
+        background: #0a476a;
+
+        p {
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 20px;
+          color: #fff;
+          text-align: center;
+          display: none;
+        }
+
+        img {
+          width: 16px;
+          height: 16px;
+        }
+      }
+    }
+  }
+  .infoScheduleTables {
+    width: 100%;
+    margin-top: 24px;
+    .table-wrapper {
+      border: 1px solid #e6eeef;
+      border-radius: 4px;
+      width: 100%;
+      overflow-x: auto;
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        thead {
+          tr {
+            th {
+              min-width: 160px;
+              padding: 12px 16px;
+              color: #0a476a;
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 24px;
+              text-align: left;
+              background: #f3f5f6;
+              border-right: 1px solid #e6eeef;
+              &:last-child {
+                border-right: none;
+              }
+            }
+          }
+        }
+        tbody {
+          width: 100%;
+          tr {
+            td {
+              padding: 12px 16px;
+              color: #0a476a;
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 24px;
+              text-align: left;
+              border-right: 1px solid #e6eeef;
+              border-bottom: 1px solid #e6eeef;
+              &:last-child {
+                border-right: none;
+              }
+            }
+          }
+        }
+      }
+    }
+    .graphicTable {
+      width: 100%;
+      margin-top: 30px;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .infoScheduleContainer {
+    margin: 116px auto 0;
+
+    .infoScheduleHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .infoScheduleMain {
+      .smallTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .filters {
+        gap: 14px;
+      }
+    }
+    .infoScheduleTables {
+      margin-top: 20px;
+      .graphicTable {
+        margin-top: 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .infoScheduleContainer {
+    .infoScheduleMain {
+      .filters {
+        gap: 14px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        :global(.ant-select) {
+          max-width: 100%;
+        }
+        .searchBtn {
+          grid-column: span 2;
+          width: 100%;
+          min-width: 0;
+          p {
+            display: block;
+          }
+
+          img {
+            display: none;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .infoScheduleContainer {
+    margin: 100px auto 0;
+
+    .infoScheduleHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .infoScheduleMain {
+      margin-top: 16px;
+      .filters {
+        gap: 16px;
+        margin-top: 16px;
+        grid-template-columns: repeat(1, 1fr);
+        .searchBtn {
+          grid-column: auto;
+        }
+      }
+    }
+    .infoScheduleTables {
+      .table-wrapper {
+        table {
+          thead {
+            tr {
+              th {
+                font-size: 14px;
+                line-height: 20px;
+              }
+            }
+          }
+          tbody {
+            tr {
+              td {
+                font-size: 14px;
+                line-height: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

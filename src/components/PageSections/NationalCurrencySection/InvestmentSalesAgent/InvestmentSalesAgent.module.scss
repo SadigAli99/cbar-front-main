@@ -1,0 +1,174 @@
+.investmentSalesAgent-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .investmentSalesAgent-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .investmentSalesAgent-main {
+    width: 100%;
+    margin-top: 24px;
+    .investmentSalesAgent-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .salesAgents {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      .smallTitle {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #323232;
+      }
+      .salesAgents-list {
+        margin-top: 24px;
+        width: 100%;
+        border: 1px solid #f5f5f5;
+        border-radius: 4px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        .agentItem {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          padding-bottom: 24px;
+          width: 100%;
+          border-bottom: 1px solid #f5f5f5;
+          img {
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+          }
+          p {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 24px;
+            color: #1e1e1e;
+          }
+          &:last-child {
+            padding-bottom: 0;
+            border-bottom: none;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .investmentSalesAgent-container {
+    margin: 116px auto 0;
+    .investmentSalesAgent-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .investmentSalesAgent-main {
+      margin-top: 20px;
+      .salesAgents {
+        margin-top: 36px;
+        .smallTitle {
+          font-size: 18px;
+          line-height: 28px;
+        }
+        .salesAgents-list {
+          margin-top: 20px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .investmentSalesAgent-container {
+    margin: 100px auto 0;
+    .investmentSalesAgent-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .investmentSalesAgent-main {
+      margin-top: 16px;
+      .investmentSalesAgent-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .salesAgents {
+        margin-top: 24px;
+        .smallTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .salesAgents-list {
+          margin-top: 16px;
+          padding: 20px;
+          gap: 20px;
+          .agentItem {
+            padding-bottom: 20px;
+            img {
+              width: 20px;
+              height: 20px;
+              min-width: 20px;
+            }
+            p {
+              font-size: 14px;
+              line-height: 20px;
+              color: #1e1e1e;
+            }
+          }
+        }
+      }
+    }
+  }
+}

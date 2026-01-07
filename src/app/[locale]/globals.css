@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+}
+input {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background: transparent;
+}
+.p-lr {
+  padding-left: 108px;
+  padding-right: 108px;
+}
+.mobileMenu {
+  display: none;
+}
+strong {
+  color: #424242 !important;
+  font-weight: 700;
+}
+.ant-breadcrumb {
+  li {
+    &:last-child {
+      color: #0a476a !important;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .p-lr {
+    padding-left: 60px;
+    padding-right: 60px;
+  }
+  .ant-breadcrumb {
+    display: none;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .p-lr {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+@media print {
+  body * {
+    visibility: hidden; /* hamısını gizlə */
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible; /* yalnız bu sahəni göstər */
+  }
+  .print-area {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  /* İstəmədiklərini gizlətmək üçün */
+  .no-print {
+    display: none !important;
+  }
+}

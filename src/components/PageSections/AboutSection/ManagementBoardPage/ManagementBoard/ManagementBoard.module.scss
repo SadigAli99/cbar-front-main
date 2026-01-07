@@ -1,0 +1,67 @@
+.managementBoardContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .managementBoardHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .managementBoards {
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .managementBoardContainer {
+    margin: 116px auto 0;
+
+    .managementBoardHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .managementBoards {
+      margin-top: 20px;
+      gap: 30px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .managementBoardContainer {
+    margin: 100px auto 0;
+
+    .managementBoardHead {
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .managementBoards {
+      gap: 24px;
+    }
+  }
+}

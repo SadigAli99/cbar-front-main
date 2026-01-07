@@ -1,0 +1,58 @@
+.azirCharContainer {
+  width: 100%;
+  border-radius: 4px;
+  background: rgba(231, 237, 240, 0.4);
+  padding: 40px 80px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+  .azirCharTitle {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    color: #041e2d;
+  }
+  .azirChar {
+    margin-top: 24px;
+    width: 100%;
+  }
+  .azirCharNote {
+    width: 100%;
+    border-radius: 4px;
+    margin-top: 60px;
+    padding: 16px;
+    background: #e9d29d;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #041e2d;
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .azirCharContainer {
+    padding: 40px 30px;
+    margin-top: 20px;
+    .azirCharTitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .azirCharNote {
+      margin-top: 24px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .azirCharContainer {
+    padding: 10px;
+    .azirChar {
+      margin-top: 20px;
+    }
+    .azirCharNote {
+      margin-top: 20px;
+      font-size: 14px;
+      line-height: 24px;
+    }
+  }
+}

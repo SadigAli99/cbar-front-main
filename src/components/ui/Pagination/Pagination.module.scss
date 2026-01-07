@@ -1,0 +1,49 @@
+.pagination {
+  margin-top: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 6px;
+  .pageDirection {
+    background: transparent;
+    border: 1px solid #f5f5f5;
+    outline: none;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    img {
+      width: 16px;
+      height: 16px;
+      min-width: 16px;
+    }
+  }
+  .disabled {
+    display: none;
+  }
+  .pageItem {
+    background: transparent;
+    border: 1px solid #f5f5f5;
+    outline: none;
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: center;
+  }
+  .active {
+    background: #0a476a;
+    border-color: #0a476a;
+    color: #fff;
+  }
+}

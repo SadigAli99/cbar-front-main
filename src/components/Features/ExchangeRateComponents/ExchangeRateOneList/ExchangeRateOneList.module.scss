@@ -1,0 +1,273 @@
+.oneExchangeRateContainer {
+  width: 100%;
+  border: 1px solid #e6eeef;
+  border-radius: 4px;
+  .filter {
+    width: 100%;
+    padding: 20px 20px 36px;
+    .filterInner {
+      width: 100%;
+      background: #f5f5f5;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      .dateInput {
+        width: 100%;
+        position: relative;
+        .calenderIcon {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 12px;
+          width: 24px;
+          height: 24px;
+          z-index: 2;
+          img {
+            width: 100%;
+            height: 100%;
+          }
+        }
+        :global(.ant-picker) {
+          width: 100%;
+          padding-left: 44px;
+          height: 48px;
+          border-color: #f0f0f0;
+          &:hover {
+            border-color: #f0f0f0;
+          }
+          :global(.ant-picker-outlined) {
+            &:focus-within {
+              box-shadow: none !important;
+            }
+          }
+          :global(.ant-picker-input) {
+            input {
+              font-weight: 500;
+              font-size: 16px;
+              line-height: 24px;
+              color: #939393;
+            }
+          }
+        }
+      }
+      .currencySelect {
+        width: 100%;
+        position: relative;
+        .moneyIcon {
+          position: absolute;
+          top: 50%;
+          transform: translateY(-50%);
+          left: 12px;
+          width: 24px;
+          height: 24px;
+          z-index: 2;
+          img {
+            width: 100%;
+            height: 100%;
+          }
+        }
+        :global(.ant-select) {
+          width: 100%;
+          height: 48px;
+          outline: none;
+          border-radius: 4px;
+
+          :global(.ant-select-selector) {
+            border-color: #f0f0f0 !important;
+            box-shadow: none !important;
+            height: 48px; /* konteyner hündürlüyü ilə uyğun */
+            display: flex;
+            align-items: center;
+            padding-left: 44px;
+          }
+
+          :global(.ant-select-arrow) {
+            color: #07324b;
+          }
+
+          :global(.ant-select-selection-item) {
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 24px;
+            color: #07324b;
+          }
+        }
+      }
+      .searchCurrencyBtn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 16px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #ffffff;
+        background: #0a476a;
+        border-radius: 4px;
+        transition: 0.2s ease-in-out;
+        img {
+          min-width: 16px;
+          width: 16px;
+          height: 16px;
+        }
+      }
+      .searchCurrencyBtn.disabled {
+        opacity: 0.5;
+        cursor: not-allowed;
+        pointer-events: none;
+      }
+    }
+  }
+  .filterResult {
+    width: 100%;
+    .resultHead {
+      padding: 0 20px 36px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      .smallTitle {
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 36px;
+        color: #0a476a;
+      }
+      .exportFile {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #0a476a;
+        border: 2px solid #0a476a;
+        text-wrap: nowrap;
+        border-radius: 4px;
+        padding: 10px;
+        img {
+          width: 16px;
+          height: 16px;
+          min-width: 16px;
+        }
+      }
+    }
+    .tableWrapper {
+      width: 100%;
+      overflow-x: auto;
+      .table {
+        width: 100%;
+        border-collapse: collapse;
+
+        thead {
+          tr {
+            th {
+              text-align: start;
+              font-size: 16px;
+              line-height: 24px;
+              font-weight: 700;
+              color: #0a476a;
+              padding: 24px 20px;
+              border-top: 1px solid #e6eeef;
+            }
+          }
+        }
+
+        tbody {
+          tr {
+            td {
+              padding: 24px 20px;
+              font-size: 16px;
+              line-height: 24px;
+              font-weight: 500;
+              color: #939393;
+              border-top: 1px solid #e6eeef;
+              vertical-align: middle;
+              text-wrap: nowrap;
+              img {
+                width: 24px;
+                height: 24px;
+                min-width: 24px;
+                display: inline-block;
+                vertical-align: middle;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .oneExchangeRateContainer {
+    border: none;
+    border-radius: 0;
+    margin-top: 24px;
+    .filter {
+      width: 100%;
+      padding: 0;
+      .filterInner {
+        background: transparent;
+        border-radius: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0;
+        .searchCurrencyBtn {
+          padding: 14px 16px;
+          font-weight: 500;
+          font-size: 14px;
+          line-height: 20px;
+          width: 100%;
+          justify-content: center;
+          img {
+            display: none;
+          }
+        }
+      }
+    }
+    .filterResult {
+      .resultHead {
+        padding: 0;
+        margin-top: 24px;
+        .smallTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .exportFile {
+          font-size: 14px;
+          line-height: 20px;
+          padding: 12px 10px;
+        }
+      }
+      .tableWrapper {
+        margin-top: 16px;
+        border: 1px solid #e6eeef;
+        border-radius: 4px;
+        .table {
+          thead {
+            tr {
+              th {
+                font-size: 14px;
+                line-height: 20px;
+                padding: 16px 12px;
+                border-top: none;
+              }
+            }
+          }
+          tbody {
+            tr {
+              td {
+                padding: 16px 12px;
+                font-size: 14px;
+                line-height: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

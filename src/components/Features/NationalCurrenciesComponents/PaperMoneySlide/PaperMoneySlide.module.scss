@@ -1,0 +1,163 @@
+.paperMoneySlideContainer {
+  width: calc(100% - 312px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-right: 1px solid #d5d5d5;
+
+  .paperMoneySlideHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0 16px 10px 0;
+    border-bottom: 1px solid #d5d5d5;
+    .headTitle {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 28px;
+      color: #0a476a;
+    }
+    .swiper-buttons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .swiper-button-prev,
+      .swiper-button-next {
+        width: 24px;
+        height: 24px;
+        min-width: 24px;
+        cursor: pointer;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+    }
+  }
+  .paperMoneySlide {
+    width: 100%;
+    margin-top: 24px;
+    position: relative;
+    padding-right: 16px;
+    .slideItem {
+      width: 444px;
+      display: flex;
+      align-items: center;
+      .itemImage {
+        min-width: 264px;
+        width: 264px;
+        padding: 12px;
+        height: 160px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img {
+          width: 100%;
+          height: 100%;
+          max-width: 100%;
+          max-height: 136px;
+          object-fit: contain;
+        }
+      }
+      .itemBody {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        .itemTitle {
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 36px;
+          color: #0a476a;
+        }
+        .itemReleaseDate {
+          font-family: Montserrat;
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 28px;
+          color: #424242;
+        }
+        .itemTopic {
+          margin-top: 8px;
+          font-weight: 400;
+          font-size: 18px;
+          line-height: 28px;
+          color: #6d6d6d;
+        }
+      }
+    }
+    &::after {
+      z-index: 1;
+      position: absolute;
+      content: '';
+      top: 0;
+      right: 0;
+      height: 100%;
+      width: 90px;
+      background: linear-gradient(87.04deg, rgba(255, 255, 255, 0) 2.46%, #ffffff 75.82%);
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .paperMoneySlideContainer {
+    .paperMoneySlide {
+      padding-right: 0;
+      .slideItem {
+        width: 353px;
+        align-items: flex-start;
+        flex-direction: column;
+        margin-right: 24px;
+        .itemImage {
+          min-width: 0;
+          width: 100%;
+          padding: 0;
+          height: 196px;
+          img {
+            max-width: 100%;
+            max-height: 196px;
+            object-fit: contain;
+          }
+        }
+        .itemBody {
+          display: flex;
+          flex-direction: row;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 4px 8px;
+          .itemTitle {
+            font-size: 18px;
+            line-height: 28px;
+          }
+          .itemReleaseDate {
+            font-size: 14px;
+            line-height: 20px;
+          }
+          .itemTopic {
+            width: 100%;
+            margin-top: 0;
+            font-size: 14px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .paperMoneySlideContainer {
+    width: 100%;
+    border-right: none;
+    .paperMoneySlideHead {
+      gap: 12px;
+      padding: 0 0 8px 0;
+      border-bottom: 1px solid #d5d5d5;
+    }
+    .paperMoneySlide {
+      margin-top: 16px;
+      &::after {
+        display: none;
+      }
+    }
+  }
+}

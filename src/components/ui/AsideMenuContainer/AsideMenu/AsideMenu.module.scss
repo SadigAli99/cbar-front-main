@@ -1,0 +1,29 @@
+.asideMenu-container {
+  max-width: 1224px;
+  width: 100%;
+  margin: 0 auto;
+  .asideMenu {
+    width: 100%;
+    padding: 30px;
+    background: #fff;
+    display: grid;
+    grid-template-columns: minmax(0, 550px) 1px minmax(0, 550px);
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 2px 0px 10px 0px #67666633;
+    .asideMenu-left {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      list-style: none;
+    }
+    .line {
+      width: 1px;
+      height: 100%;
+      background: #d9d9d9;
+    }
+  }
+}

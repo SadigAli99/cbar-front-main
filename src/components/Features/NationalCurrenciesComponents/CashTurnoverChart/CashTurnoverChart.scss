@@ -1,0 +1,11 @@
+.recharts-default-legend {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 24px !important;
+  gap: 16px;
+  .recharts-legend-item {
+    margin-right: 0 !important;
+  }
+}

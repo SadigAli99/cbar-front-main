@@ -1,0 +1,56 @@
+.counterfeitMonitoringSystem {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 24px;
+  .smallTitle {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 32px;
+    color: #323232;
+  }
+  .description {
+    margin-top: 16px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+  }
+  .monitoringSystemLink {
+    margin-top: 16px;
+    border: 2px solid #0a476a;
+    display: flex;
+    align-items: center;
+    border-radius: 4px;
+    gap: 8px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #0a476a;
+    width: max-content;
+    padding: 14px;
+    img {
+      width: 16px;
+      min-width: 16px;
+      height: 16px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .counterfeitMonitoringSystem {
+    margin-top: 16px;
+    .smallTitle {
+      font-weight: 500;
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .description {
+      font-size: 14px;
+      line-height: 24px;
+    }
+    .monitoringSystemLink {
+      padding: 10px;
+    }
+  }
+}

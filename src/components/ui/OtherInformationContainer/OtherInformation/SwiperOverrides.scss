@@ -1,0 +1,35 @@
+.swiper-button-prev,
+.swiper-button-next {
+  top: 16px;
+  bottom: auto;
+  color: #041722;
+  --swiper-navigation-size: 16px;
+}
+.swiper-button-prev {
+  left: auto;
+  right: 150px;
+}
+.swiper-button-next {
+  right: 116px;
+}
+@media only screen and (max-width: 1250px) {
+  .swiper-button-prev,
+  .swiper-button-next {
+    top: 13px;
+    --swiper-navigation-size: 15px;
+  }
+  .swiper-button-prev {
+    right: 102px;
+  }
+  .swiper-button-next {
+    right: 68px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .swiper-button-prev {
+    right: 62px;
+  }
+  .swiper-button-next {
+    right: 28px;
+  }
+}

@@ -1,0 +1,76 @@
+.aboutSlideItem {
+  width: 100%;
+  .box-title,
+  .box-year {
+    font-weight: 600;
+    font-size: 30px;
+    line-height: 40px;
+    color: #0a476a;
+    padding-bottom: 18px;
+    border-bottom: 2px solid #0a476a;
+    position: relative;
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -9px;
+      left: 0;
+      width: 14px;
+      height: 14px;
+      border-radius: 100px;
+      background: #e7edf0;
+      border: 2px solid #0a476a;
+    }
+  }
+  .box-title {
+    display: flex;
+    align-items: flex-end;
+    height: 140px;
+    padding-right: 12px;
+  }
+  .item-body {
+    padding: 18px 10px 0 4px;
+    p {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      color: #555555;
+    }
+    ul {
+      padding-left: 16px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .aboutSlideItem {
+    .box-title,
+    .box-year {
+      font-size: 28px;
+      line-height: 34px;
+      color: #0a476a;
+      padding-bottom: 16px;
+      &::after {
+        bottom: -8px;
+        width: 12px;
+        height: 12px;
+      }
+    }
+    .box-title {
+      height: 118px;
+    }
+    .item-body {
+      padding: 16px 10px 0 4px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .aboutSlideItem {
+    .box-title,
+    .box-year {
+      font-size: 26px;
+      line-height: 32px;
+    }
+    .box-title {
+      height: 112px;
+    }
+  }
+}

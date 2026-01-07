@@ -1,0 +1,170 @@
+.cashCirculation-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .cashCirculation-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .cashCirculation-main {
+    margin-top: 24px;
+    width: 100%;
+    .allTimeCirculation {
+      width: 100%;
+      .smallTitle {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+      }
+      .allTimeCirculationChart {
+        margin-top: 16px;
+        width: 100%;
+        background: #f5f5f5;
+        box-shadow: 0px 0px 20px 0px rgba(208, 227, 226, 0.16) inset;
+        border-radius: 4px;
+        padding: 36px 24px 36px 12px;
+      }
+      .downloadFile {
+        margin-top: 24px;
+        display: flex;
+        align-items: center;
+        border: 2px solid #0a476a;
+        border-radius: 4px;
+        gap: 8px;
+        font-weight: 500;
+        font-size: 16px;
+        color: #0a476a;
+        line-height: 24px;
+        width: max-content;
+        padding: 10px;
+        img {
+          min-width: 16px;
+          width: 16px;
+          height: 16px;
+        }
+      }
+    }
+    .turnoverByYear {
+      width: 100%;
+      margin-top: 40px;
+      .smallTitle {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #1e1e1e;
+      }
+      :global(.ant-select) {
+        width: 100%;
+        max-width: 180px;
+        height: 56px;
+        outline: none;
+        border-radius: 4px;
+        margin-top: 8px;
+        :global(.ant-select-selector) {
+          border-color: #f0f0f0 !important;
+          box-shadow: none !important;
+          height: 56px; /* konteyner hündürlüyü ilə uyğun */
+          display: flex;
+          align-items: center;
+          padding-left: 12px;
+        }
+
+        :global(.ant-select-arrow) {
+          color: #07324b;
+        }
+
+        :global(.ant-select-selection-item) {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #07324b;
+        }
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .cashCirculation-container {
+    margin: 116px auto 0;
+
+    .cashCirculation-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .cashCirculation-main {
+      .allTimeCirculation {
+        .allTimeCirculationChart {
+          padding: 30px 20px 30px 10px;
+        }
+      }
+      .turnoverByYear {
+        margin-top: 30px;
+        :global(.ant-select) {
+          width: 100%;
+          max-width: 160px;
+          height: 48px;
+          :global(.ant-select-selector) {
+            height: 48px;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .cashCirculation-container {
+    margin: 100px auto 0;
+
+    .cashCirculation-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .cashCirculation-main {
+      margin-top: 16px;
+      .allTimeCirculation {
+        .smallTitle {
+          font-size: 14px;
+          line-height: 20px;
+        }
+        .allTimeCirculationChart {
+          padding: 20px 20px 20px 0px;
+        }
+        .downloadFile {
+          margin-top: 16px;
+          padding: 8px;
+        }
+      }
+      .turnoverByYear {
+        margin-top: 24px;
+        .smallTitle {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}

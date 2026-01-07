@@ -1,0 +1,74 @@
+.box {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid #f5f5f5;
+  box-shadow: 0px 4px 5.7px 0px rgba(234, 234, 234, 0.24);
+  border-radius: 4px;
+  transition: 0.35s ease-in-out;
+  .icon {
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0a476a;
+    border-radius: 4px;
+    img {
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+    }
+  }
+  h3 {
+    margin-top: 26px;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 32px;
+    color: #000;
+  }
+  .short-desc {
+    width: 100%;
+    margin-top: 8px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #6d6d6d;
+  }
+  &:hover {
+    box-shadow: 0px 4px 34.8px 0px rgba(163, 163, 163, 0.35);
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .box {
+    .icon {
+      width: 56px;
+      height: 56px;
+      min-width: 56px;
+    }
+    h3 {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .short-desc {
+      font-size: 15px;
+      line-height: 24px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .box {
+    .icon {
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+    }
+    h3 {
+      margin-top: 24px;
+    }
+  }
+}

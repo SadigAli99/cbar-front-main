@@ -1,0 +1,42 @@
+.note-box {
+  border: 1px solid #b3c6d1;
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 200px;
+  p {
+    font-weight: 500;
+    font-size: 36px;
+    line-height: 48px;
+    color: #07324b;
+  }
+  h3 {
+    color: #555555;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .note-box {
+    gap: 10px;
+    height: auto;
+    min-height: 180px;
+    p {
+      font-size: 32px;
+      line-height: 44px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .note-box {
+    padding: 16px;
+    p {
+      font-size: 24px;
+    }
+  }
+}

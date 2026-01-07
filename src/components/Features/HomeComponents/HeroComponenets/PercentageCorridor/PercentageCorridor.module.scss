@@ -1,0 +1,57 @@
+.percentageCorridor {
+  width: 100%;
+  h2 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 32px;
+    color: #fff;
+    padding-bottom: 4px;
+    width: 100%;
+    border-bottom: 1px solid #5b849b;
+  }
+  .percentageCorridor-items {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 40px;
+    gap: 20px;
+    .percentageCorridor-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      h3 {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #fff;
+      }
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #fff;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .percentageCorridor {
+    h2 {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .percentageCorridor-items {
+      margin-top: 30px;
+      gap: 16px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .percentageCorridor {
+    .percentageCorridor-items {
+      margin-top: 20px;
+    }
+  }
+}

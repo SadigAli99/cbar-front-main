@@ -1,0 +1,128 @@
+.salesAgents-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .salesAgents-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .salesAgents-main {
+    margin-top: 24px;
+    width: 100%;
+    .salesAgents-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .onSaleCommemorativeContainer {
+      margin-top: 40px;
+      padding-top: 40px;
+      border-top: 1px solid #f5f5f5;
+      width: 100%;
+      .onlySalesSystemTitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 28px;
+        color: #38393c;
+        margin-bottom: 24px;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .salesAgents-container {
+    margin: 116px auto 0;
+
+    .salesAgents-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .salesAgents-main {
+      margin-top: 20px;
+      .onSaleCommemorativeContainer {
+        margin-top: 24px;
+        padding-top: 24px;
+        .onlySalesSystemTitle {
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .salesAgents-container {
+    margin: 100px auto 0;
+
+    .salesAgents-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .salesAgents-main {
+      margin-top: 16px;
+      .salesAgents-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .onSaleCommemorativeContainer {
+        margin-top: 16px;
+        padding-top: 16px;
+        .onlySalesSystemTitle {
+          font-size: 16px;
+          line-height: 24px;
+          margin-bottom: 16px;
+        }
+      }
+    }
+  }
+}

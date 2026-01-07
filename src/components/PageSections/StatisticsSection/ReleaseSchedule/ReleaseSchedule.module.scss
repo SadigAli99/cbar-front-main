@@ -1,0 +1,156 @@
+.releaseSchedule-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .releaseSchedule-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .ant-table-cell-row-hover {
+    background: transparent !important;
+  }
+  .releaseSchedule-main {
+    margin-top: 24px;
+    width: 100%;
+    .releaseSchedule-table {
+      width: 100%;
+      .table-item {
+        width: 100%;
+        .table-head {
+          width: 100%;
+          padding: 16px;
+          background: #b3c6d1;
+          font-weight: 600;
+          font-size: 18px;
+          line-height: 28px;
+          text-align: center;
+          color: #041722;
+        }
+        .tableSub {
+          width: 100%;
+          .tableSubTitle {
+            padding: 16px;
+            border: 1px solid #f0f0f0;
+            border-top: none;
+            border-bottom: none;
+            font-weight: 600;
+            font-size: 18px;
+            line-height: 28px;
+            color: #1e1e1e;
+          }
+          .sub-tableSubTitle {
+            padding: 16px;
+            border: 1px solid #f0f0f0;
+            border-bottom: none;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 24px;
+            color: #1e1e1e;
+          }
+        }
+        .ant-table-container {
+          border-radius: 0 !important;
+        }
+      }
+    }
+    .files {
+      margin-top: 50px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+      .fileCard {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .releaseSchedule-container {
+    margin: 116px auto 0;
+    .releaseSchedule-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .releaseSchedule-main {
+      .releaseSchedule-table {
+        .table-item {
+          td {
+            padding: 12px;
+          }
+          .table-head {
+            font-size: 16px;
+          }
+          .tableSub {
+            .tableSubTitle {
+              font-size: 16px;
+            }
+            .sub-tableSubTitle {
+              font-size: 14px;
+              line-height: 20px;
+            }
+          }
+        }
+      }
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .releaseSchedule-container {
+    .releaseSchedule-main {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .releaseSchedule-container {
+    margin: 100px auto 0;
+    .releaseSchedule-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .releaseSchedule-main {
+      margin-top: 16px;
+      .releaseSchedule-table {
+        .table-item {
+          td {
+            padding: 8px;
+          }
+          .table-head {
+            line-height: 24px;
+          }
+          .tableSub {
+            .tableSubTitle {
+              line-height: 24px;
+            }
+          }
+        }
+      }
+      .files {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
+}

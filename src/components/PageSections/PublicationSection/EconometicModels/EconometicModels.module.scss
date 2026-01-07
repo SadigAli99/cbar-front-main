@@ -1,0 +1,134 @@
+.econometicModels-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .econometicModels-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .econometicModels-main {
+    margin-top: 24px;
+    width: 100%;
+    .econometicModels-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+
+    .files {
+      margin-top: 24px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+
+      .fileCard {
+        width: 100%;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .econometicModels-container {
+    margin: 116px auto 0;
+
+    .econometicModels-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .econometicModels-main {
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .econometicModels-container {
+    .econometicModels-main {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .econometicModels-container {
+    margin: 100px auto 0;
+
+    .econometicModels-head {
+      flex-direction: column;
+      align-items: start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .econometicModels-main {
+      margin-top: 16px;
+
+      .econometicModels-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .files {
+        display: none;
+      }
+
+      .mobile-filecard-slide {
+        width: 100%;
+        margin-top: 16px;
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+.nakhcivanBulletin {
+  margin-top: 30px;
+  width: 100%;
+  .accordion-list {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .nakhcivanBulletin {
+    margin-top: 24px;
+    .accordion-list {
+      gap: 20px;
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .nakhcivanBulletin {
+    .accordion-list {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .nakhcivanBulletin {
+    margin-top: 20px;
+    .accordion-list {
+      .files {
+        display: none;
+      }
+    }
+  }
+}

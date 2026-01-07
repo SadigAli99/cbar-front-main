@@ -1,0 +1,134 @@
+.checkFakeMoneyContainer {
+  width: 100%;
+  margin-top: 60px;
+  .sectionTitle {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 36px;
+    color: #323232;
+  }
+  .filter {
+    margin-top: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    width: 100%;
+    input {
+      width: 100%;
+      max-width: 480px;
+      border: 1px solid #f0f0f0;
+      border-radius: 4px;
+      padding: 16px 12px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #0a476a;
+      &::placeholder {
+        color: #939393;
+      }
+    }
+    .filterBtn {
+      border: 2px solid #0a476a;
+      border-radius: 4px;
+      padding: 14px 10px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #0a476a;
+      width: 216px;
+      min-width: 216px;
+    }
+  }
+  .filterResult {
+    width: 100%;
+    margin-top: 40px;
+    .nominalTitle {
+      font-weight: 500;
+      font-size: 20px;
+      line-height: 32px;
+      color: #323232;
+      padding-bottom: 8px;
+      width: 100%;
+      border-bottom: 1px solid #f5f5f5;
+    }
+    .nominalTabs {
+      width: 100%;
+      margin: 24px 0;
+      .slideItem {
+        width: auto;
+        .nominalTab {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 12px 16px;
+          border-radius: 4px;
+          border: 1px solid #e7edf0;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #939393;
+        }
+        .nominalTab.active {
+          background: #0a476a;
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .checkFakeMoneyContainer {
+    margin-top: 24px;
+    .sectionTitle {
+      font-size: 22px;
+      line-height: 32px;
+    }
+    .filterResult {
+      margin-top: 24px;
+      .nominalTitle {
+        font-size: 18px;
+        line-height: 28px;
+        padding-bottom: 6px;
+      }
+      .nominalTabs {
+        .slideItem {
+          .nominalTab {
+            font-size: 14px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .checkFakeMoneyContainer {
+    .sectionTitle {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .filter {
+      margin-top: 16px;
+      gap: 16px;
+      flex-direction: column;
+      align-items: start;
+      input {
+        max-width: 100%;
+        padding: 14px 10px;
+      }
+      .filterBtn {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+    .filterResult {
+      .nominalTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .nominalTabs {
+        margin: 16px 0;
+      }
+    }
+  }
+}

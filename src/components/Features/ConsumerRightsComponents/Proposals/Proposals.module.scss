@@ -1,0 +1,68 @@
+.proposals-container {
+  width: 100%;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  .sectionTitle {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 32px;
+    color: #323232;
+  }
+  .proposals {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    .accDetailTxt {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+      ul {
+        padding-left: 18px;
+      }
+      img {
+        max-width: 100%;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .proposals-container {
+    gap: 12px;
+    .sectionTitle {
+      font-size: 18px;
+      line-height: 28px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .proposals-container {
+    margin-top: 16px;
+    .sectionTitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .proposals {
+      gap: 8px;
+      .accDetailTxt {
+        font-size: 14px;
+        line-height: 24px;
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}

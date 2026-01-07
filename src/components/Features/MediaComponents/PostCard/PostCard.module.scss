@@ -1,0 +1,114 @@
+.postCard {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e6eeef;
+  .card-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    .time {
+      font-weight: 600;
+      font-size: 14px;
+      line-height: 20px;
+      color: #0a476a;
+    }
+    .post-title {
+      margin-top: 20px;
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 28px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      color: #1e1e1e;
+    }
+    .description {
+      margin-top: 10px;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      color: #787878;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      color: #1e1e1e;
+    }
+  }
+  .icon {
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d5d5d5;
+    transition: 0.3s ease-in-out;
+    opacity: 0;
+    border-radius: 100px;
+    img {
+      width: 24px;
+      height: 24px;
+    }
+  }
+  &:hover {
+    .icon {
+      opacity: 1;
+    }
+  }
+  &:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .postCard {
+    .card-content {
+      .post-title {
+        margin-top: 16px;
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+    .icon {
+      width: 40px;
+      min-width: 40px;
+      height: 40px;
+      img {
+        width: 22px;
+        height: 22px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .postCard {
+    padding-bottom: 20px;
+    .card-content {
+      .time {
+        font-size: 12px;
+        line-height: 16px;
+      }
+      .post-title {
+        margin-top: 12px;
+        font-weight: 500;
+      }
+      .description {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+    .icon {
+      display: none;
+    }
+    &:last-child {
+      padding-bottom: 0;
+    }
+  }
+}

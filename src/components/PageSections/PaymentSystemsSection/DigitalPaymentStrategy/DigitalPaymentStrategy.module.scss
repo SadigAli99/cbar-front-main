@@ -1,0 +1,76 @@
+.digitalPaymentStrategy-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .digitalPaymentStrategy-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .digitalPaymentStrategy-files {
+    width: 100%;
+    margin-top: 24px;
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .digitalPaymentStrategy-container {
+    margin: 116px auto 0;
+    .digitalPaymentStrategy-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .digitalPaymentStrategy-files {
+      .files {
+        gap: 30px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .digitalPaymentStrategy-container {
+    .digitalPaymentStrategy-files {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .digitalPaymentStrategy-container {
+    margin: 100px auto 0;
+    .digitalPaymentStrategy-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .digitalPaymentStrategy-files {
+      margin-top: 16px;
+      .files {
+        display: none;
+      }
+    }
+    .fileSections {
+      gap: 24px;
+    }
+  }
+}

@@ -1,0 +1,164 @@
+.exchangeRateContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .exchangeRateHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .exchangeRateMain {
+    margin-top: 24px;
+    width: 100%;
+    .exchangeRateContent {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .exchangeRateXML {
+      margin-top: 16px;
+      width: 100%;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+      a {
+        margin-top: 8px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 28px;
+        color: #2461dc;
+      }
+    }
+    .exchangeRateTabs {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-left: 24px;
+      margin-top: 40px;
+      .tabBtn {
+        padding: 8px 12px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #939393;
+        background: #f5f5f5;
+        border-radius: 4px 4px 0 0;
+        transition: 0.3s ease-in-out;
+      }
+      .tabBtn.active {
+        background: #0a476a;
+        color: #fff;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .exchangeRateContainer {
+    margin: 116px auto 0;
+
+    .exchangeRateHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .exchangeRateMain {
+      .exchangeRateTabs {
+        margin-top: 24px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .exchangeRateContainer {
+    margin: 100px auto 0;
+
+    .exchangeRateHead {
+      flex-direction: column;
+      align-items: start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .exchangeRateMain {
+      margin-top: 16px;
+      .exchangeRateContent {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .exchangeRateXML {
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+        a {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .exchangeRateTabs {
+        padding-left: 0;
+        margin-top: 16px;
+        flex-direction: column;
+        .tabBtn {
+          width: 100%;
+          padding: 12px;
+          font-size: 14px;
+          line-height: 20px;
+          border-radius: 4px;
+        }
+      }
+    }
+  }
+}

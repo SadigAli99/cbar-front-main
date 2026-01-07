@@ -1,0 +1,21 @@
+.linkLi {
+  width: 100%;
+  .asideMainLink {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #d5d5d5;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #1e1e1e;
+    img {
+      width: 24px;
+      min-width: 24px;
+      height: 24px;
+    }
+  }
+}

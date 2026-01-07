@@ -1,0 +1,17 @@
+.formerChairmanContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+}
+
+@media only screen and (max-width: 1250px) {
+  .formerChairmanContainer {
+    margin: 105px auto 0;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .formerChairmanContainer {
+    margin: 100px auto 0;
+  }
+}

@@ -1,0 +1,24 @@
+.yieldCurve-container {
+  margin-top: 24px;
+  border: 1px solid #f5f5f5;
+  border-radius: 4px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 460px) minmax(0, 676px);
+  gap: 40px;
+  width: 100%;
+}
+@media only screen and (max-width: 1250px) {
+  .yieldCurve-container {
+    margin-top: 20px;
+    padding: 20px;
+    grid-template-columns: minmax(0, 420px) minmax(0, 676px);
+    gap: 30px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .yieldCurve-container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}

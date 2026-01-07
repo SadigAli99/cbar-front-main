@@ -1,0 +1,105 @@
+.currencyFeatures {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  .currencyFeaturesLeft {
+    width: calc(100% - 524px);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    .featuresDescription {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+    }
+    .characteristics {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      border: 1px solid #e7edf0;
+      border-radius: 4px;
+      .characteristicsItem {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        border-bottom: 1px solid #e7edf0;
+        &:last-child {
+          border-bottom: none;
+        }
+        .characteristicsLabel {
+          padding: 18px 12px;
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 20px;
+          color: #787878;
+          width: 100%;
+          border-right: 1px solid #e7edf0;
+        }
+        .characteristicsValue {
+          padding: 18px 12px;
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 20px;
+          color: #323232;
+          width: 100%;
+        }
+      }
+    }
+  }
+  .currencyFeaturesRight {
+    min-width: 500px;
+    width: 500px;
+    display: flex;
+    align-items: flex-start;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .currencyFeatures {
+    .currencyFeaturesLeft {
+      width: calc(100% - 394px);
+    }
+    .currencyFeaturesRight {
+      min-width: 370px;
+      width: 370px;
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .currencyFeatures {
+    flex-direction: column-reverse;
+    .currencyFeaturesLeft {
+      flex-direction: column-reverse;
+      width: 100%;
+    }
+    .currencyFeaturesRight {
+      min-width: 0;
+      width: 100%;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .currencyFeatures {
+    gap: 16px;
+    .currencyFeaturesLeft {
+      gap: 16px;
+      .featuresDescription {
+        font-size: 14px;
+        line-height: 24px;
+      }
+      .characteristics {
+        .characteristicsItem {
+          .characteristicsLabel {
+            padding: 12px;
+          }
+          .characteristicsValue {
+            padding: 12px;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,92 @@
+.moneyMarketContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .moneyMarketHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .methodologicalExplanation {
+    margin-top: 70px;
+    width: 100%;
+    .smallTitle {
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 32px;
+      color: #323232;
+    }
+    .explanation {
+      width: 100%;
+      margin-top: 24px;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .moneyMarketContainer {
+    margin: 116px auto 0;
+
+    .moneyMarketHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .methodologicalExplanation {
+      margin-top: 40px;
+      .smallTitle {
+        font-size: 18px;
+        line-height: 28px;
+      }
+      .explanation {
+        margin-top: 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .moneyMarketContainer {
+    margin: 100px auto 0;
+
+    .moneyMarketHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .methodologicalExplanation {
+      margin-top: 24px;
+      .smallTitle {
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .explanation {
+        font-size: 14px;
+        line-height: 24px;
+      }
+    }
+  }
+}

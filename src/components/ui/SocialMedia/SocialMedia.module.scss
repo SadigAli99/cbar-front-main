@@ -1,0 +1,38 @@
+.socialmedia {
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  .socialItem {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #0a476a;
+    img {
+      max-width: 100%;
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .socialmedia {
+    margin-top: 20px;
+    .socialItem {
+      width: 32px;
+      height: 32px;
+      min-width: 32px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .socialmedia {
+    margin-top: 16px;
+  }
+}

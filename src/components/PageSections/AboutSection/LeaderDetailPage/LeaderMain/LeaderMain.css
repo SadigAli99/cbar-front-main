@@ -1,0 +1,158 @@
+.leaderDetail-main {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 600px;
+  width: 100%;
+  .leaderFullName {
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 36px;
+    color: #041722;
+  }
+  .leaderPosition {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #555555;
+    margin-top: 32px;
+  }
+  .leaderContact {
+    margin-top: 44px;
+    padding: 20px 0;
+    border-top: 1px solid #e7edf0;
+    border-bottom: 1px solid #e7edf0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    .contact_item {
+      display: flex;
+      align-items: flex-start;
+      gap: 4px;
+      p {
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        color: #06273a;
+        text-wrap: nowrap;
+      }
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+        p {
+          font-weight: 400;
+          color: #424242;
+        }
+      }
+    }
+  }
+  .detail {
+    margin-top: 44px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    .detailBox {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+      .detailTitle {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 32px;
+        color: #07324b;
+      }
+      .desc {
+        width: 100%;
+        ul {
+          padding-left: 18px;
+        }
+        li,
+        p {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          color: #38393c;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .leaderDetail-main {
+    max-width: 600px;
+    width: 100%;
+    .leaderFullName {
+      font-size: 24px;
+    }
+    .leaderPosition {
+      margin-top: 28px;
+    }
+    .leaderContact {
+      margin-top: 40px;
+      padding: 16px 0;
+      gap: 14px;
+      .contact_item {
+        p {
+          font-size: 15px;
+          line-height: 22px;
+        }
+        span {
+          font-size: 15px;
+          line-height: 22px;
+        }
+      }
+    }
+    .detail {
+      margin-top: 40px;
+      gap: 20px;
+      .detailBox {
+        .detailTitle {
+          font-size: 18px;
+          line-height: 28px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .leaderDetail-main {
+    max-width: 100%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .leaderDetail-main {
+    .leaderFullName {
+      font-size: 24px;
+      line-height: 30px;
+    }
+    .leaderPosition {
+      margin-top: 24px;
+    }
+    .leaderContact {
+      margin-top: 30px;
+      padding: 14px 0;
+      gap: 12px;
+    }
+    .detail {
+      margin-top: 30px;
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .leaderDetail-main {
+    .leaderContact {
+      .contact_item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  }
+}

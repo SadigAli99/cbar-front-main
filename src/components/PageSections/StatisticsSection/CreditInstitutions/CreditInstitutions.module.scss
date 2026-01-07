@@ -1,0 +1,152 @@
+.creditInstitution-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .creditInstitution-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .accordion-list {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+
+    .files-group {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 40px;
+      width: 100%;
+
+      .file-group-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        width: 100%;
+
+        .files-group-title {
+          font-weight: 600;
+          font-size: 20px;
+          line-height: 28px;
+          color: #041722;
+        }
+      }
+    }
+
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+
+    .sub_acc {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+      padding-left: 20px;
+      width: 100%;
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .creditInstitution-container {
+    margin: 116px auto 0;
+
+    .creditInstitution-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .accordion-list {
+      gap: 20px;
+
+      .files-group {
+        gap: 30px;
+
+        .file-group-item {
+          .files-group-title {
+            font-size: 18px;
+          }
+        }
+      }
+
+      .files {
+        gap: 30px 20px;
+      }
+
+      .sub_acc {
+        gap: 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .creditInstitution-container {
+    .accordion-list {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .creditInstitution-container {
+    margin: 100px auto 0;
+
+    .creditInstitution-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .accordion-list {
+      margin-top: 16px;
+
+      .files-group {
+        gap: 20px;
+
+        .file-group-item {
+          gap: 16px;
+
+          .files-group-title {
+            font-size: 16px;
+            line-height: 28px;
+          }
+        }
+      }
+
+      .files {
+        display: none;
+      }
+    }
+  }
+}

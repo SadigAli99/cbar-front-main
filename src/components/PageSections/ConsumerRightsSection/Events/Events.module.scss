@@ -1,0 +1,81 @@
+.consumerEvents-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .consumerEvents-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .accordions {
+    margin-top: 24px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    .accDetailTxt {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+      ul {
+        padding-left: 18px;
+      }
+      img {
+        max-width: 100%;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .consumerEvents-container {
+    margin: 116px auto 0;
+    .consumerEvents-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .consumerEvents-container {
+    margin: 100px auto 0;
+    .consumerEvents-head {
+      flex-direction: column;
+      align-items: flex-start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .accordions {
+      gap: 8px;
+      margin-top: 16px;
+      .accDetailTxt {
+        font-size: 14px;
+        line-height: 24px;
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+.centralBankNotes-container {
+  margin-top: 24px;
+  border: 1px solid #f5f5f5;
+  border-radius: 4px;
+  padding: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 600px) minmax(0, 536px);
+  gap: 40px;
+  width: 100%;
+  .notes {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    .note-time {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      p {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #787878;
+      }
+    }
+    .note-boxes {
+      margin-top: 24px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .centralBankNotes-container {
+    margin-top: 20px;
+    padding: 20px;
+    gap: 30px;
+    .notes {
+      .note-time {
+        p {
+          font-size: 15px;
+          line-height: 22px;
+        }
+      }
+      .note-boxes {
+        margin-top: 20px;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .centralBankNotes-container {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .centralBankNotes-container {
+    gap: 20px;
+    .notes {
+      .note-boxes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+      }
+    }
+  }
+}

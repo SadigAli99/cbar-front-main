@@ -1,0 +1,208 @@
+.counterfeitStatistics-container {
+  width: 100%;
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  .smallTitle {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 20px;
+    line-height: 32px;
+    color: #323232;
+  }
+  .tableWrapper {
+    margin-top: 24px;
+    max-width: 100%;
+    width: max-content;
+    overflow-x: auto;
+    border: 1px solid #e7edf0;
+    border-radius: 4px;
+    .table {
+      width: max-content;
+      max-width: 100%;
+      border-collapse: collapse;
+      thead {
+        tr {
+          th {
+            text-align: center;
+            font-size: 12px;
+            line-height: 16px;
+            font-weight: 400;
+            color: #000;
+            padding: 10px;
+            border-right: 1px solid #e7edf0;
+            min-width: 72px;
+            &:last-child {
+              border-right: none;
+            }
+          }
+        }
+      }
+
+      tbody {
+        tr {
+          td {
+            text-align: center;
+            font-size: 12px;
+            line-height: 16px;
+            font-weight: 400;
+            color: #000;
+            padding: 10px;
+            border-right: 1px solid #e7edf0;
+            border-top: 1px solid #e7edf0;
+            &:last-child {
+              border-right: none;
+            }
+          }
+        }
+      }
+    }
+  }
+  .chartContainer {
+    width: 100%;
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 350px) minmax(0, calc(100% - 350px));
+    gap: 24px;
+    .percentChart {
+      max-width: 360px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: rgba(245, 245, 245, 0.6);
+      border-radius: 4px;
+      padding: 24px;
+      gap: 24px;
+      .miniTitle {
+        font-weight: 400;
+        font-style: Italic;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        color: #555555;
+      }
+    }
+    .barChart {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: rgba(245, 245, 245, 0.6);
+      border-radius: 4px;
+      padding: 24px;
+      gap: 24px;
+      .miniTitle {
+        font-weight: 400;
+        font-style: Italic;
+        font-size: 14px;
+        line-height: 20px;
+        text-align: center;
+        color: #555555;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .counterfeitStatistics-container {
+    margin-top: 24px;
+    .chartContainer {
+      margin-top: 20px;
+      grid-template-columns: minmax(0, 350px) minmax(0, calc(100% - 350px));
+      gap: 20px;
+      .percentChart {
+        max-width: 360px;
+        gap: 12px;
+      }
+      .barChart {
+        padding: 24px 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .counterfeitStatistics-container {
+    .chartContainer {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .counterfeitStatistics-container {
+    .smallTitle {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .tableWrapper {
+      margin-top: 16px;
+      width: 100%;
+      .table {
+        width: 100%;
+        display: flex;
+        align-items: flex-start;
+        thead {
+          width: 100%;
+          tr {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            th {
+              width: 100%;
+              padding: 8px;
+              border-right: 1px solid #e7edf0;
+              border-bottom: 1px solid #e7edf0;
+              &:last-child {
+                border-right: 1px solid #e7edf0;
+                border-bottom: none;
+              }
+            }
+          }
+        }
+        tbody {
+          width: 100%;
+          tr {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            td {
+              width: 100%;
+              padding: 8px;
+              border-right: none;
+              border-top: 1px solid #e7edf0;
+              &:last-child {
+                border-right: none;
+              }
+              &:first-child {
+                border-top: none;
+              }
+            }
+          }
+        }
+      }
+    }
+    .chartContainer {
+      margin-top: 16px;
+      gap: 16px;
+      .percentChart {
+        max-width: 100%;
+        padding: 16px;
+        gap: 16px;
+        .miniTitle {
+          font-size: 12px;
+        }
+      }
+      .barChart {
+        padding: 24px 0;
+        gap: 16px;
+        .miniTitle {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}

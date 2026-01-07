@@ -1,0 +1,38 @@
+.navbar {
+  width: 100%;
+  background: #0a476a;
+  .nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    position: relative;
+    z-index: 4;
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    .navMenu {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      list-style: none;
+      max-width: 1130px;
+      width: 100%;
+    }
+  }
+}
+.asideMenuWrapper {
+  position: absolute;
+  top: 194px;
+  left: 0;
+  width: 100%;
+  z-index: 13;
+}
+@media only screen and (max-width: 1250px) {
+  .navbar {
+    display: none;
+  }
+  .asideMenuWrapper {
+    display: none;
+  }
+}

@@ -1,0 +1,139 @@
+.managementBoardChairman {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 36px;
+  .managementBoardHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    h2 {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 36px;
+      letter-spacing: 0%;
+      color: #041722;
+      text-wrap: nowrap;
+    }
+
+    .line {
+      width: 100%;
+      background: #b3c6d1;
+      height: 1px;
+    }
+  }
+  .chairman {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    .chairmanImg {
+      width: 288px;
+      max-height: 300px;
+      border-radius: 4px;
+
+      img {
+        width: 100%;
+        max-height: 300px;
+        object-fit: cover;
+        border-radius: 4px;
+      }
+    }
+
+    .chairmanBody {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+
+      .chairmanFullName {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #041722;
+      }
+
+      .chairmanPosition {
+        color: #555555;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .managementBoardChairman {
+    gap: 32px;
+    .managementBoardHead {
+      gap: 20px;
+
+      h2 {
+        font-size: 22px;
+        line-height: 32px;
+      }
+    }
+    .chairman {
+      gap: 14px;
+
+      .chairmanImg {
+        width: 268px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .managementBoardContainer {
+    .managementBoards {
+      .managementBoardViceChairman {
+        .viceChairmens {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .managementBoardChairman {
+    gap: 28px;
+    .managementBoardHead {
+      gap: 16px;
+
+      h2 {
+        font-size: 20px;
+        line-height: 30px;
+      }
+    }
+    .chairman {
+      .chairmanImg {
+        width: 248px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .managementBoardChairman {
+    .chairman {
+      .chairmanImg {
+        width: 100%;
+        max-height: max-content;
+
+        img {
+          height: auto;
+          max-height: max-content;
+        }
+      }
+    }
+  }
+}

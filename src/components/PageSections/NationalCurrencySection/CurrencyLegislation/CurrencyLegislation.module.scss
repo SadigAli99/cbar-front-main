@@ -1,0 +1,139 @@
+.currencyLegislation-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .currencyLegislation-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .currencyLegislation {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+    .currencyLegislation-item {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      padding-bottom: 36px;
+      border-bottom: 1px solid #e7edf0;
+      .itemTitle {
+        color: #041e2d;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+      }
+      .files {
+        margin-top: 16px;
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px 24px;
+
+        .fileCard {
+          width: 100%;
+        }
+      }
+      &:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .currencyLegislation-container {
+    margin: 116px auto 0;
+
+    .currencyLegislation-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .currencyLegislation {
+      width: 100%;
+      margin-top: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 36px;
+      .currencyLegislation-item {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 36px;
+        .itemTitle {
+          color: #041e2d;
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .files {
+          gap: 30px 20px;
+        }
+        &:last-child {
+          padding-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .currencyLegislation-container {
+    .currencyLegislation {
+      .currencyLegislation-item {
+        .files {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .currencyLegislation-container {
+    margin: 100px auto 0;
+
+    .currencyLegislation-head {
+      flex-direction: column;
+      align-items: start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .currencyLegislation {
+      .currencyLegislation-item {
+        .files {
+          display: none;
+        }
+        .mobile-filecard-slide {
+          width: 100%;
+          margin-top: 16px;
+        }
+      }
+    }
+  }
+}

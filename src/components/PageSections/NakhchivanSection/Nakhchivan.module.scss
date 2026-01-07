@@ -1,0 +1,109 @@
+.nakhchivan-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .nakhchivan-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .nakhchivanMain {
+    width: 100%;
+    margin-top: 30px;
+    .nakhchivanDesktopTabs {
+      width: 100%;
+
+      .tabsSlide {
+        width: 100%;
+
+        .slideItem {
+          width: max-content;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          .tabItem {
+            padding: 12px 16px;
+            border-radius: 4px;
+            border: 1px solid #e7edf0;
+            background: #fff;
+            color: #939393;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 24px;
+            transition: 0.3s ease-in-out;
+
+            &:hover {
+              border-color: #8eaaba;
+            }
+          }
+
+          .tabItem.active {
+            background: #0a476a;
+            border-color: #0a476a;
+            color: #fff;
+          }
+        }
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .nakhchivan-container {
+    margin: 116px auto 0;
+
+    .nakhchivan-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .nakhchivanMain {
+      width: 100%;
+      margin-top: 24px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .nakhchivan-container {
+    margin: 100px auto 0;
+
+    .nakhchivan-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .nakhchivanMain {
+      margin-top: 20px;
+      .nakhchivanDesktopTabs {
+        .tabsSlide {
+          .slideItem {
+            .tabItem {
+              font-size: 14px;
+              line-height: 20px;
+            }
+          }
+        }
+      }
+    }
+  }
+}

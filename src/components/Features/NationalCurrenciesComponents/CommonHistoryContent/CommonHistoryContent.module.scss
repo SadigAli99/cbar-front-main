@@ -1,0 +1,55 @@
+.commonHistory {
+  width: 100%;
+  margin-top: 24px;
+  .commonHistory-title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 36px;
+    color: #323232;
+  }
+  .commonHistoryDescription {
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #38393c;
+  }
+  .commonHistoryCarts {
+    margin-top: 60px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+  }
+  .cartsOnMobile {
+    display: none;
+    width: 100%;
+    margin-top: 24px;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .commonHistory {
+    .commonHistoryCarts {
+      margin-top: 32px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .commonHistory {
+    .commonHistoryCarts {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .commonHistory {
+    .commonHistoryCarts {
+      display: none;
+    }
+    .cartsOnMobile {
+      display: block;
+    }
+  }
+}

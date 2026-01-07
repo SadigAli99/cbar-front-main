@@ -1,0 +1,275 @@
+.changingCurrency-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .changingCurrency-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .changingCurrency-main {
+    margin-top: 24px;
+    width: 100%;
+    .changingCurrency-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .examples {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+    }
+    .exchangePointsContainer {
+      width: 100%;
+      margin-top: 60px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      .smallTitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 28px;
+        color: #1e1e1e;
+      }
+      .exchangePoints {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 24px;
+        border: 1px solid #f5f5f5;
+        border-radius: 4px;
+      }
+      .note {
+        margin-top: 24px;
+        width: 100%;
+        p {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 28px;
+          color: #424242;
+        }
+      }
+    }
+    .identifyCounterfeitMoney {
+      margin-top: 80px;
+      width: 100%;
+      .smallTitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 28px;
+        color: #1e1e1e;
+      }
+      .description {
+        margin-top: 16px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #424242;
+      }
+      .more {
+        margin-top: 16px;
+        border: 2px solid #0a476a;
+        display: flex;
+        align-items: center;
+        border-radius: 4px;
+        gap: 8px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #0a476a;
+        width: max-content;
+        padding: 14px;
+        img {
+          width: 16px;
+          min-width: 16px;
+          height: 16px;
+        }
+      }
+    }
+    .changingCurrency-faqs {
+      margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      .faqsTitle {
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 28px;
+        color: #1e1e1e;
+      }
+      .faqs {
+        margin-top: 24px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .changingCurrency-container {
+    margin: 116px auto 0;
+
+    .changingCurrency-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .changingCurrency-main {
+      margin-top: 20px;
+      .examples {
+        gap: 20px;
+      }
+      .exchangePointsContainer {
+        margin-top: 40px;
+      }
+      .identifyCounterfeitMoney {
+        margin-top: 40px;
+      }
+      .changingCurrency-faqs {
+        margin-top: 40px;
+        .faqs {
+          margin-top: 20px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .changingCurrency-container {
+    .changingCurrency-main {
+      .examples {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .changingCurrency-container {
+    margin: 100px auto 0;
+
+    .changingCurrency-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .changingCurrency-main {
+      margin-top: 16px;
+      .changingCurrency-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .examples {
+        margin-top: 16px;
+        gap: 16px;
+      }
+      .exchangePointsContainer {
+        margin-top: 24px;
+        .smallTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .exchangePoints {
+          margin-top: 16px;
+        }
+        .note {
+          margin-top: 16px;
+          p {
+            font-size: 14px;
+            line-height: 24px;
+          }
+        }
+      }
+      .identifyCounterfeitMoney {
+        margin-top: 36px;
+        .smallTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .description {
+          margin-top: 16px;
+          font-size: 14px;
+        }
+        .more {
+          padding: 10px;
+        }
+      }
+      .changingCurrency-faqs {
+        margin-top: 36px;
+        .faqsTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .faqs {
+          margin-top: 16px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .changingCurrency-container {
+    .changingCurrency-main {
+      .examples {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
+}

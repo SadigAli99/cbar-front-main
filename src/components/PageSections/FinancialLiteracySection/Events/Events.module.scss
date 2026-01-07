@@ -1,0 +1,130 @@
+.financialEventsContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .financialEventsHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .accordionList {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  /* Ant Design cədvəl üslubları (globalda) */
+  :global(.ant-table-cell-row-hover) {
+    background: transparent !important;
+  }
+
+  :global(.ant-table-wrapper) {
+    :global(.ant-table-container) {
+      border-radius: 4px;
+
+      table {
+        width: 100% !important;
+        border-radius: 4px !important;
+      }
+    }
+
+    th {
+      background: transparent !important;
+
+      &::before {
+        display: none;
+      }
+    }
+
+    tbody {
+      border-radius: 4px !important;
+
+      tr {
+        border-radius: 4px !important;
+
+        td {
+          a {
+            color: #194396;
+          }
+        }
+
+        &:nth-child(2) {
+          td:last-child {
+            border-top-right-radius: 4px;
+          }
+        }
+
+        &:last-child {
+          border-bottom-left-radius: 4px;
+
+          td {
+            &:first-child {
+              border-bottom-left-radius: 4px;
+            }
+            &:last-child {
+              border-bottom-right-radius: 4px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .financialEventsContainer {
+    margin: 116px auto 0;
+
+    .financialEventsHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .financialEventsContainer {
+    margin: 100px auto 0;
+
+    .financialEventsHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .accordionList {
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    :global(.ant-table-wrapper) {
+      tbody tr td:last-child {
+        width: 550px;
+        min-width: 550px;
+      }
+    }
+  }
+}

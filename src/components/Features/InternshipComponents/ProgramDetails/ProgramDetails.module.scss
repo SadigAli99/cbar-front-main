@@ -1,0 +1,45 @@
+.internProgramInfo {
+  margin-top: 30px;
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+  }
+  p,
+  span {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .internProgramInfo {
+    margin-top: 20px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .internProgramInfo {
+    margin-top: 16px;
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-size: 14px;
+      line-height: 24px;
+    }
+    p,
+    span {
+      font-size: 14px;
+      line-height: 24px;
+    }
+  }
+}

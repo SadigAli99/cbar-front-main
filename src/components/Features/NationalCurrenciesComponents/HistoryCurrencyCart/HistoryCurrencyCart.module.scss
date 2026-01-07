@@ -1,0 +1,84 @@
+.historicalMoney {
+  width: 100%;
+  background: rgba(245, 245, 245, 0.6);
+  box-shadow: 0px 0px 20px 0px rgba(208, 227, 226, 0.16) inset;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+
+  .boxImage {
+    position: relative;
+    width: 100%;
+    height: 148px;
+    perspective: 1000px; // 3D flip effekti
+
+    .imgFront,
+    .imgBack {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      backface-visibility: hidden;
+      border-radius: 4px;
+      transition: transform 0.6s ease;
+    }
+
+    .imgBack {
+      transform: rotateY(180deg);
+    }
+  }
+
+  &.active {
+    .boxImage {
+      .imgFront {
+        transform: rotateY(180deg);
+      }
+      .imgBack {
+        transform: rotateY(360deg);
+      }
+    }
+  }
+
+  .boxBottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    .flipImg,
+    .zoomImg {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-weight: 500;
+      font-size: 14px;
+      line-height: 20px;
+      color: #939393;
+      img {
+        width: 14px;
+        height: 14px;
+        min-width: 14px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .historicalMoney {
+    padding: 24px 12px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .historicalMoney {
+    padding: 20px;
+    .boxBottom {
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 8px;
+    }
+  }
+}

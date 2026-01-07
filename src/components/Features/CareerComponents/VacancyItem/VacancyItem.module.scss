@@ -1,0 +1,67 @@
+.vacancy-item {
+  width: 100%;
+  background: #fafafa;
+  border-radius: 4px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  .item-main {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-start;
+    gap: 4px;
+    width: 100%;
+    .vacancyName {
+      font-weight: 600;
+      font-size: 16px;
+      line-height: 24px;
+      color: #0a476a;
+    }
+    .deadline {
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 20px;
+      color: #787878;
+    }
+  }
+  .goDetailVacancy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border-radius: 4px;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    color: #ffffff;
+    text-wrap: nowrap;
+    background: #0a476a;
+    img {
+      min-width: 16px;
+      width: 16px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .vacancy-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    .item-main {
+      gap: 8px;
+      .vacancyName {
+        font-size: 14px;
+        line-height: 20px;
+      }
+      .deadline {
+        font-size: 12px;
+        line-height: 16px;
+      }
+    }
+    .goDetailVacancy {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+}

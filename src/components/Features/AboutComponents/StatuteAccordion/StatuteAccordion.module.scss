@@ -1,0 +1,94 @@
+.statutesList {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 60px;
+  .statuteItem {
+    background: #e7edf0;
+    border-radius: 4px;
+    border: 1px solid #e6eeef;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    width: 100%;
+    padding: 16px;
+    .statuteBtn {
+      width: 100%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      span {
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        color: #323232;
+        text-align: start;
+      }
+      img {
+        width: 24px;
+        height: 24px;
+        min-width: 24px;
+      }
+    }
+    .statute-body {
+      width: 100%;
+      border-top: 1px solid #e6eeef;
+      padding-top: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        color: #323232;
+      }
+      .statuteLink {
+        padding: 16px 60px;
+        border-radius: 4px;
+        color: #fff;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        background: #0a476a;
+      }
+    }
+    .statuteBtn.active {
+      span {
+        color: #3b6c88;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .statutesList {
+    gap: 8px;
+    margin-top: 40px;
+    .statuteItem {
+      gap: 12px;
+      padding: 12px 16px;
+      .statuteBtn {
+        span {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+      .statute-body {
+        padding-top: 20px;
+        p {
+          font-size: 14px;
+          line-height: 20px;
+        }
+        .statuteLink {
+          padding: 12px 60px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.footer-menu {
+  max-width: 340px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+@media only screen and (max-width: 1250px) {
+  .footer-menu {
+    max-width: 320px;
+    gap: 18px;
+  }
+}
+@media only screen and (max-width: 992px) {
+  .footer-menu {
+    max-width: 45%;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .footer-menu {
+    max-width: 48%;
+  }
+}
+@media only screen and (max-width: 575px) {
+  .footer-menu {
+    max-width: 100%;
+  }
+}

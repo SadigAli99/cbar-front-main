@@ -1,0 +1,32 @@
+.yearlyCirculation-container {
+  width: 100%;
+  background: rgba(231, 237, 240, 0.4);
+  padding: 40px 80px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  .boxTitle {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    color: #041e2d;
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .yearlyCirculation-container {
+    padding: 30px 60px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .yearlyCirculation-container {
+    padding: 20px 0px;
+    gap: 16px;
+    .boxTitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+}

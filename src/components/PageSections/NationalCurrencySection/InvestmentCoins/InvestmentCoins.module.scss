@@ -1,0 +1,177 @@
+.investmentCoins-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .investmentCoins-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041e2d;
+    }
+  }
+  .investmentCoins-main {
+    width: 100%;
+    margin-top: 24px;
+    .investmentCoins-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .investmentCoins-categories {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      margin-top: 24px;
+      .categoryLink {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #ffffff;
+        border-radius: 4px;
+        border: 1px solid #e7edf0;
+        padding: 20px;
+        gap: 20px;
+        .categoryImg {
+          width: 100%;
+          min-width: 0;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 4px;
+          height: 154px;
+          padding: 20px 30px;
+          background: rgba(245, 245, 245, 0.6);
+          box-shadow: 0px 2px 20px 0px rgba(138, 161, 157, 0.08) inset;
+          img {
+            max-width: 180px;
+            max-height: 80px;
+            object-fit: contain;
+          }
+        }
+        .categoryName {
+          font-weight: 500;
+          font-size: 16px;
+          line-height: 24px;
+          color: #555555;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .investmentCoins-container {
+    margin: 116px auto 0;
+
+    .investmentCoins-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .investmentCoins-main {
+      margin-top: 20px;
+      .investmentCoins-categories {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        .categoryLink {
+          gap: 16px;
+          .categoryImg {
+            padding: 24px;
+            img {
+              max-height: 90px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .investmentCoins-container {
+    .investmentCoins-main {
+      .investmentCoins-categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .investmentCoins-container {
+    margin: 100px auto 0;
+
+    .investmentCoins-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .investmentCoins-main {
+      margin-top: 16px;
+      .investmentCoins-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .investmentCoins-categories {
+        gap: 16px;
+        grid-template-columns: repeat(1, 1fr);
+        .categoryLink {
+          .categoryImg {
+            height: 184px;
+            img {
+              max-width: 240px;
+              max-height: 120px;
+            }
+          }
+          .categoryName {
+            font-size: 14px;
+            line-height: 20px;
+          }
+        }
+      }
+    }
+  }
+}

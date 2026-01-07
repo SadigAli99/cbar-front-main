@@ -1,0 +1,170 @@
+.reviewApplications {
+  width: 100%;
+  margin-top: 24px;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  .files {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 24px;
+  }
+  .accDetailTxt {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    color: #424242;
+    p {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    img {
+      max-width: 100%;
+    }
+  }
+  .links {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+    a {
+      max-width: 288px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px;
+      border: 1px solid #0a476a;
+      border-radius: 4px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      &:nth-child(odd) {
+        background: #0a476a;
+        color: #fff;
+      }
+      &:nth-child(even) {
+        background: #fff;
+        color: #0a476a;
+      }
+    }
+  }
+  .videos {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    .videoBox {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 24px;
+      .videoTitle {
+        font-size: 18px;
+        line-height: 28px;
+        color: #041722;
+        font-weight: 500;
+      }
+      .videoItem {
+        max-width: 600px;
+        width: 100%;
+        height: 340px;
+        border-radius: 4px;
+        iframe {
+          width: 100%;
+          height: 100%;
+          border: none;
+          object-fit: contain;
+          border-radius: 4px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .reviewApplications {
+    .files {
+      gap: 30px 20px;
+    }
+    .links {
+      a {
+        padding: 12px;
+      }
+    }
+    .videos {
+      gap: 24px;
+      .videoBox {
+        gap: 20px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .reviewApplications {
+    .files {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .reviewApplications {
+    margin-top: 16px;
+    margin-bottom: 14px;
+    gap: 8px;
+    .files {
+      display: none;
+    }
+    .accDetailTxt {
+      font-size: 14px;
+      line-height: 24px;
+      p {
+        font-size: 14px;
+        line-height: 24px;
+      }
+    }
+    .links {
+      gap: 12px;
+      a {
+        max-width: 248px;
+        padding: 14px;
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+    .videos {
+      gap: 20px;
+      .videoBox {
+        gap: 16px;
+        .videoTitle {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        .videoItem {
+          height: 240px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .reviewApplications {
+    .links {
+      flex-direction: column;
+      align-items: flex-start;
+      a {
+        max-width: 100%;
+      }
+    }
+  }
+}

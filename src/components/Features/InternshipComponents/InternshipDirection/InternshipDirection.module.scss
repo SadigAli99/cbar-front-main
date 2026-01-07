@@ -1,0 +1,113 @@
+.internshipDirections {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 30px;
+  gap: 16px;
+  .internDirectionItem {
+    width: 100%;
+    border: 1px solid #f5f5f5;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    .item-main {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      .icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+      .item-content {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-startx;
+        .item-title {
+          font-weight: 500;
+          font-size: 18px;
+          line-height: 28px;
+          color: #0a476a;
+        }
+        p {
+          font-weight: 400;
+          font-size: 14px;
+          line-height: 24px;
+          color: #424242;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          overflow: hidden;
+          -webkit-box-orient: vertical;
+        }
+      }
+    }
+    .more {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #0a476a;
+      img {
+        width: 16px;
+        height: 16px;
+        min-width: 16px;
+        transition: 0.2s ease-in-out;
+        transform: scaleY(1);
+      }
+    }
+  }
+  .internDirectionItem.active {
+    .item-main {
+      .item-content {
+        p {
+          -webkit-line-clamp: initial;
+          overflow: initial;
+          -webkit-box-orient: initial;
+        }
+      }
+    }
+    .more {
+      img {
+        transform: scaleY(-1);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .internshipDirections {
+    margin-top: 20px;
+    gap: 12px;
+  }
+}
+@media only screen and (max-width: 768px) {
+  .internshipDirections {
+    margin-top: 16px;
+    .internDirectionItem {
+      .item-main {
+        .icon {
+          width: 30px;
+          height: 30px;
+          min-width: 30px;
+        }
+        .item-content {
+          .item-title {
+            font-size: 16px;
+            line-height: 24px;
+          }
+        }
+      }
+    }
+  }
+}

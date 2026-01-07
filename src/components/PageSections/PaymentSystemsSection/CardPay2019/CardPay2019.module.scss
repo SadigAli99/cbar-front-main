@@ -1,0 +1,43 @@
+.cardPay2019-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .cardPay2019-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .cardPay2019-container {
+    margin: 116px auto 0;
+    .cardPay2019-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .cardPay2019-container {
+    margin: 100px auto 0;
+    .cardPay2019-head {
+      flex-direction: column;
+      align-items: start;
+      .title {
+        font-size: 24px;
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+.serviceProssing-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .serviceProssing-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .serviceProssing-main {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 40px;
+    width: 100%;
+    .serviceCenter {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 20px;
+      h2 {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 32px;
+        color: #323232;
+      }
+      .accordions {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+    }
+    .prossingActivities {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+      h2 {
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 32px;
+        color: #323232;
+      }
+      .prossingTxt {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+        p {
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 28px;
+          color: #424242;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .serviceProssing-container {
+    margin: 116px auto 0;
+    .serviceProssing-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .serviceProssing-main {
+      gap: 30px;
+      .serviceCenter {
+        h2 {
+          font-size: 18px;
+          line-height: 28px;
+        }
+      }
+      .prossingActivities {
+        h2 {
+          font-size: 18px;
+          line-height: 28px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .serviceProssing-container {
+    margin: 100px auto 0;
+    .serviceProssing-head {
+      flex-direction: column;
+      align-items: flex-start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .serviceProssing-main {
+      margin-top: 16px;
+      gap: 24px;
+      .serviceCenter {
+        gap: 16px;
+        .accordions {
+          gap: 8px;
+        }
+      }
+      .prossingActivities {
+        .prossingTxt {
+          font-size: 14px;
+          line-height: 24px;
+          p {
+            font-size: 14px;
+            line-height: 24px;
+          }
+        }
+      }
+    }
+  }
+}

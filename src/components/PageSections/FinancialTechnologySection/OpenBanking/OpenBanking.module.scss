@@ -1,0 +1,117 @@
+.openBankingContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .openBankingHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .openBankingMain {
+    width: 100%;
+    margin-top: 24px;
+    .content {
+      width: 100%;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+      ul,
+      ol {
+        padding-left: 18px;
+      }
+    }
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 24px;
+      gap: 24px;
+    }
+    .mobileFiles {
+      margin-top: 20px;
+      width: 100%;
+      display: none;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .openBankingContainer {
+    margin: 116px auto 0;
+
+    .openBankingHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .openBankingMain {
+      .files {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 24px;
+        gap: 24px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .openBankingContainer {
+    .openBankingMain {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .openBankingContainer {
+    margin: 100px auto 0;
+
+    .openBankingHead {
+      flex-direction: column;
+      align-items: start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .openBankingMain {
+      margin-top: 16px;
+      .content {
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .files {
+        display: none;
+      }
+
+      .mobileFiles {
+        display: block;
+      }
+    }
+  }
+}

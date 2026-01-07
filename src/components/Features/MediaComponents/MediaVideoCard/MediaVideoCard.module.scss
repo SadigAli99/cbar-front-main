@@ -1,0 +1,107 @@
+.video-item {
+  width: 100%;
+  height: 250px;
+  .video-cover-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 100%;
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(
+        0deg,
+        #126696 14.99%,
+        rgba(18, 102, 150, 0.24) 45.14%,
+        rgba(255, 255, 255, 0) 99.8%
+      );
+      z-index: 2;
+      transition: 0.5s ease-in-out;
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(60%);
+      border-radius: 4px;
+    }
+    &:hover {
+      &::after {
+        opacity: 1;
+      }
+    }
+    .content {
+      position: absolute;
+      z-index: 3;
+      top: 0;
+      left: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      width: 100%;
+      height: 100%;
+      gap: 4px;
+      .playIcon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        margin-left: auto;
+        object-fit: initial;
+        filter: none;
+        border-radius: 100px;
+        transition: none;
+      }
+      h3 {
+        margin-top: auto;
+        width: 100%;
+        font-weight: 600;
+        font-size: 16px;
+        line-height: 24px;
+        color: #fff;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        -webkit-box-orient: vertical;
+      }
+      p {
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 20px;
+        color: #fff;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .video-item {
+    height: 220px;
+    .video-cover-link {
+      .content {
+        h3 {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .video-item {
+    height: 180px;
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .video-item {
+    height: 220px;
+  }
+}

@@ -1,0 +1,229 @@
+.receptionCitizens-container {
+  width: 100%;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  .sectionTitle {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 32px;
+    color: #323232;
+  }
+  .receptionCitizens {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    .accDetailTxt {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+      ul {
+        padding-left: 18px;
+      }
+      img {
+        max-width: 100%;
+      }
+    }
+    .links {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      width: 100%;
+      a {
+        max-width: 288px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 14px;
+        border: 1px solid #0a476a;
+        border-radius: 4px;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+        &:nth-child(odd) {
+          background: #0a476a;
+          color: #fff;
+        }
+        &:nth-child(even) {
+          background: #fff;
+          color: #0a476a;
+        }
+      }
+    }
+    .videos {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 28px;
+      .videoBox {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 24px;
+        .videoItem {
+          max-width: 600px;
+          width: 100%;
+          height: 340px;
+          border-radius: 4px;
+          iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            object-fit: contain;
+            border-radius: 4px;
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .receptionCitizens-container {
+    gap: 12px;
+    .sectionTitle {
+      font-size: 18px;
+      line-height: 28px;
+    }
+    .receptionCitizens {
+      .links {
+        a {
+          padding: 12px;
+        }
+      }
+      .videos {
+        gap: 24px;
+        .videoBox {
+          gap: 20px;
+        }
+      }
+      .tabs {
+        .tabRow {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 16px 24px;
+          .tabItem {
+            padding: 12px 16px;
+          }
+          .tabContent {
+            .tab-files {
+              margin-top: 12px;
+              .files {
+                gap: 30px 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .receptionCitizens-container {
+    .receptionCitizens {
+      .tabs {
+        .tabRow {
+          .tabContent {
+            .tab-files {
+              .files {
+                grid-template-columns: repeat(2, 1fr);
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .receptionCitizens-container {
+    margin-top: 16px;
+    .sectionTitle {
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .receptionCitizens {
+      width: 100%;
+      gap: 8px;
+      .accDetailTxt {
+        font-size: 14px;
+        line-height: 24px;
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .links {
+        gap: 12px;
+        a {
+          max-width: 248px;
+          padding: 14px;
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+      .videos {
+        gap: 20px;
+        .videoBox {
+          gap: 16px;
+          .videoTitle {
+            font-size: 16px;
+            line-height: 24px;
+          }
+          .videoItem {
+            height: 240px;
+          }
+        }
+      }
+      .tabs {
+        gap: 8px;
+        .tabRow {
+          grid-template-columns: 1fr;
+          gap: 8px;
+          .tabContent {
+            grid-column: 1;
+            .accDetailTxt {
+              font-size: 14px;
+              line-height: 24px;
+              p {
+                font-size: 14px;
+                line-height: 24px;
+              }
+            }
+            .tab-files {
+              .files {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .receptionCitizens-container {
+    .receptionCitizens {
+      .links {
+        flex-direction: column;
+        align-items: flex-start;
+        a {
+          max-width: 100%;
+        }
+      }
+    }
+  }
+}

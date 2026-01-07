@@ -1,0 +1,53 @@
+.documentReports-container {
+  margin: 120px auto 0;
+  max-width: 1440px;
+  width: 100%;
+  h2 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+    color: #041e2d;
+  }
+  .documentReports-boxes {
+    margin-top: 40px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .documentReports-container {
+    margin: 104px auto 0;
+    h2 {
+      font-size: 28px;
+      line-height: 36px;
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .documentReports-container {
+    .documentReports-boxes {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .documentReports-container {
+    margin: 72px auto 0;
+    h2 {
+      font-size: 24px;
+    }
+    .documentReports-boxes {
+      margin-top: 30px;
+    }
+  }
+}
+@media only screen and (max-width: 575px) {
+  .documentReports-container {
+    .documentReports-boxes {
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+}

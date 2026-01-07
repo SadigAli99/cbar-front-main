@@ -1,0 +1,143 @@
+.financialLiteracyPortalContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .financialLiteracyPortalHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .financialLiteracyPortalMain {
+    width: 100%;
+    margin-top: 24px;
+    .content {
+      width: 100%;
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+
+    .portalImages {
+      margin-top: 36px;
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+
+      .portalImage {
+        width: 100%;
+        height: 220px;
+        border-radius: 4px;
+        position: relative;
+
+        img {
+          width: 100%;
+          height: 100%;
+          border-radius: 4px;
+          object-fit: cover;
+        }
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .financialLiteracyPortalContainer {
+    margin: 116px auto 0;
+
+    .financialLiteracyPortalHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .financialLiteracyPortalMain {
+      .portalImages {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        .portalImage {
+          height: 252px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .financialLiteracyPortalContainer {
+    .financialLiteracyPortalMain {
+      .portalImages {
+        .portalImage {
+          height: 212px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .financialLiteracyPortalContainer {
+    margin: 100px auto 0;
+
+    .financialLiteracyPortalHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+    .financialLiteracyPortalMain {
+      margin-top: 16px;
+      .content {
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+
+      .portalImages {
+        margin-top: 20px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 16px;
+
+        .portalImage {
+          height: 252px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .financialLiteracyPortalContainer {
+    .financialLiteracyPortalMain {
+      .portalImages {
+        grid-template-columns: repeat(1, 1fr);
+
+        .portalImage {
+          height: auto;
+        }
+      }
+    }
+  }
+}

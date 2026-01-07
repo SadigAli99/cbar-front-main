@@ -1,0 +1,42 @@
+.yearlyStats-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  h1 {
+    margin-top: 40px;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 48px;
+  }
+  .note {
+    width: 100%;
+    background: #3b6c88;
+    border-radius: 4px;
+    padding: 16px;
+    margin-top: 16px;
+    p {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      color: #fff;
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .yearlyStats-container {
+    margin: 116px auto 0;
+    h1 {
+      margin-top: 0;
+      font-size: 28px;
+      line-height: 36px;
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .yearlyStats-container {
+    margin: 100px auto 0;
+    h1 {
+      font-size: 24px;
+    }
+  }
+}

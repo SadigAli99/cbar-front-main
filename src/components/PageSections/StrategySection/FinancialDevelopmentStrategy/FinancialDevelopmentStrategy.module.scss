@@ -1,0 +1,160 @@
+.financialDevelopmentContainer {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .financialDevelopmentHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .financialDevelopmentContent {
+    margin-top: 24px;
+    width: 100%;
+
+    .image {
+      width: 288px;
+      border-radius: 4px;
+      float: left;
+      margin-right: 24px;
+      margin-bottom: 16px;
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+      }
+    }
+
+    .content {
+      p {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+        text-align: justify;
+      }
+    }
+  }
+
+  .financialDevelopmentFile {
+    margin-top: 36px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+
+    .fileTitle {
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 28px;
+      color: #424242;
+    }
+
+    .file {
+      padding: 16px;
+      background: #0a476a;
+      border-radius: 4px;
+      color: #fff;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .financialDevelopmentContainer {
+    margin: 116px auto 0;
+
+    .financialDevelopmentHead {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .financialDevelopmentFile {
+      margin-top: 24px;
+
+      .file {
+        padding: 12px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .financialDevelopmentContainer {
+    margin: 100px auto 0;
+
+    .financialDevelopmentHead {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .financialDevelopmentContent {
+      margin-top: 16px;
+
+      .content {
+        p {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+
+    .financialDevelopmentFile {
+      margin-top: 24px;
+
+      .fileTitle {
+        font-size: 14px;
+        line-height: 24px;
+      }
+
+      .file {
+        font-size: 14px;
+        line-height: 20px;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .financialDevelopmentContainer {
+    .financialDevelopmentContent {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+
+      .image {
+        width: 100%;
+        float: initial;
+        margin-right: 0;
+        margin-bottom: 0;
+        img {
+          height: auto;
+        }
+      }
+    }
+  }
+}

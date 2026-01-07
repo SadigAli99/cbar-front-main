@@ -1,0 +1,228 @@
+.aniPaymentSystem-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+  .aniPaymentSystem-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+  .aniPaymentSystem-main {
+    margin-top: 24px;
+    width: 100%;
+    .aniPaymentSystem-content {
+      width: 100%;
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-weight: 500;
+        font-size: 20px;
+        line-height: 32px;
+        color: #1e1e1e;
+      }
+      p,
+      span {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        color: #424242;
+      }
+    }
+    .moduls {
+      width: 100%;
+      margin-top: 70px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      .moduleBox {
+        width: 100%;
+        border: 1px solid #f5f5f5;
+        border-radius: 4px;
+        padding: 20px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0px 2px 4px 0px rgba(185, 185, 185, 0.08);
+        .boxTitle {
+          width: 100%;
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          overflow: hidden;
+          font-weight: 600;
+          font-size: 16px;
+          line-height: 24px;
+          height: 48px;
+          color: #041722;
+        }
+        .boxDescription {
+          margin-top: 12px;
+          padding-top: 12px;
+          border-top: 1px solid #f5f5f5;
+          width: 100%;
+          display: -webkit-box;
+          -webkit-line-clamp: 8;
+          overflow: hidden;
+          font-weight: 600;
+          font-size: 14px;
+          line-height: 28px;
+          height: 236px;
+          color: #424242;
+        }
+        .moduleMore {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          font-weight: 400;
+          font-size: 16px;
+          line-height: 24px;
+          color: #fff;
+          border-radius: 4px;
+          padding: 12px;
+          background: #0a476a;
+          margin-top: 24px;
+          transition: 0.3s ease-in-out;
+          img {
+            width: 16px;
+            min-width: 16px;
+            height: 16px;
+          }
+          &:hover {
+            background: #07324b;
+          }
+        }
+      }
+    }
+    .accordions {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      margin-top: 70px;
+      gap: 16px;
+      .decription {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 28px;
+        text-align: center;
+        color: #555555;
+        width: 100%;
+      }
+      .faqAccordions {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        width: 100%;
+      }
+    }
+  }
+}
+@media only screen and (max-width: 1250px) {
+  .aniPaymentSystem-container {
+    margin: 116px auto 0;
+    .aniPaymentSystem-head {
+      margin-top: 0;
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+    .aniPaymentSystem-main {
+      .moduls {
+        margin-top: 40px;
+        gap: 20px;
+      }
+      .accordions {
+        margin-top: 40px;
+        gap: 12px;
+        .decription {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}
+@media only screen and (max-width: 992px) {
+  .aniPaymentSystem-container {
+    .aniPaymentSystem-main {
+      .moduls {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@media only screen and (max-width: 768px) {
+  .aniPaymentSystem-container {
+    margin: 100px auto 0;
+    .aniPaymentSystem-head {
+      flex-direction: column;
+      align-items: flex-start;
+      .title {
+        font-size: 24px;
+      }
+    }
+    .aniPaymentSystem-main {
+      margin-top: 16px;
+      .aniPaymentSystem-content {
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+          font-size: 16px;
+          line-height: 24px;
+        }
+        p,
+        span {
+          font-size: 14px;
+          line-height: 24px;
+        }
+      }
+      .moduls {
+        .moduleBox {
+          .boxTitle {
+            font-size: 14px;
+            line-height: 20px;
+            height: 40px;
+          }
+          .moduleMore {
+            font-size: 14px;
+            line-height: 20px;
+            padding: 14px;
+          }
+        }
+      }
+      .accordions {
+        .faqAccordions {
+          gap: 8px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .aniPaymentSystem-container {
+    .aniPaymentSystem-main {
+      .moduls {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  }
+}

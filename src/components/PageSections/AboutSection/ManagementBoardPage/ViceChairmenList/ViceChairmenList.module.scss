@@ -1,0 +1,115 @@
+.managementBoardViceChairman {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 36px;
+
+  .managementBoardHead {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    h2 {
+      font-weight: 500;
+      font-size: 24px;
+      line-height: 36px;
+      letter-spacing: 0%;
+      color: #041722;
+      text-wrap: nowrap;
+    }
+
+    .line {
+      width: 100%;
+      background: #b3c6d1;
+      height: 1px;
+    }
+  }
+
+  .viceChairmens {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+
+    .leaderCard {
+      .cardImg {
+        height: 280px;
+      }
+    }
+  }
+}
+
+/* --- Responsive --- */
+@media only screen and (max-width: 1250px) {
+  .managementBoardViceChairman {
+    gap: 32px;
+
+    .managementBoardHead {
+      gap: 20px;
+
+      h2 {
+        font-size: 22px;
+        line-height: 32px;
+      }
+    }
+    .viceChairmens {
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+
+      .leaderCard {
+        .cardImg {
+          height: 300px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .managementBoardViceChairman {
+    .viceChairmens {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .managementBoardViceChairman {
+    gap: 28px;
+
+    .managementBoardHead {
+      gap: 16px;
+
+      h2 {
+        font-size: 20px;
+        line-height: 30px;
+      }
+    }
+
+    .viceChairmens {
+      grid-template-columns: repeat(2, 1fr);
+
+      .leaderCard {
+        .cardImg {
+          height: 380px;
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 575px) {
+  .managementBoardViceChairman {
+    .viceChairmens {
+      grid-template-columns: repeat(1, 1fr);
+
+      .leaderCard {
+        .cardImg {
+          height: auto;
+        }
+      }
+    }
+  }
+}

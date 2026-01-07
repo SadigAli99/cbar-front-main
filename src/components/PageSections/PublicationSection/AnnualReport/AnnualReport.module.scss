@@ -1,0 +1,145 @@
+.annualReport-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 36px auto 0;
+
+  .annualReport-head {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 40px;
+
+    .title {
+      font-weight: 600;
+      font-size: 32px;
+      line-height: 48px;
+      color: #041722;
+    }
+  }
+
+  .fontUrl {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 4px;
+    background: #0a476a;
+    margin-top: 24px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 16px;
+    line-height: 24px;
+    color: #fff;
+
+    &:hover {
+      background: #094160;
+      transition: 0.25s ease-in-out;
+    }
+  }
+
+  .accordion-list {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+
+    .files {
+      width: 100%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px 24px;
+    }
+  }
+  .pagination_more {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    border-radius: 4px;
+    background: #0a476a;
+    margin-top: 24px;
+    p {
+      font-weight: 500;
+      font-style: Medium;
+      font-size: 16px;
+      line-height: 24px;
+      color: #fff;
+    }
+    img {
+      min-width: 16px;
+      width: 16px;
+      height: 16px;
+    }
+    &:hover {
+      background: #094160;
+      transition: 0.25s ease-in-out;
+    }
+  }
+}
+
+@media only screen and (max-width: 1250px) {
+  .annualReport-container {
+    margin: 116px auto 0;
+
+    .annualReport-head {
+      margin-top: 0;
+
+      .title {
+        font-size: 28px;
+        line-height: 36px;
+      }
+    }
+
+    .fontUrl {
+      padding: 12px;
+    }
+
+    .accordion-list {
+      gap: 20px;
+
+      .files {
+        gap: 30px 20px;
+      }
+    }
+    .pagination_more {
+      padding: 12px;
+    }
+  }
+}
+
+@media only screen and (max-width: 992px) {
+  .annualReport-container {
+    .accordion-list {
+      .files {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .annualReport-container {
+    margin: 100px auto 0;
+
+    .annualReport-head {
+      flex-direction: column;
+      align-items: flex-start;
+
+      .title {
+        font-size: 24px;
+      }
+    }
+
+    .accordion-list {
+      margin-top: 16px;
+
+      .files {
+        display: none;
+      }
+    }
+  }
+}
